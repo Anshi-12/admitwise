@@ -111,3 +111,44 @@ def test_diversity():
         ["A", "B"],
         {"A": "USA", "B": "Canada"}
     ) == 1.0
+
+
+def test_popularity_penalty(model, profile):
+    pid = sorted(model.popular_programs)[0]
+
+    original = model.rank(
+        profile, candidate_ids=[pid]
+    )[0]
+
+    adjusted = model.rank(
+        profile,
+        candidate_ids=[pid],
+        popularity_penalty=0.05
+    )[0]
+
+    expected = max(0, original["score"] - 0.05)
+
+    assert adjusted["score"] == pytest.approx(
+        expected, abs=0.0001
+    )
+    assert adjusted["tier"] == original["tier"]
+
+
+def test_nonpopular_program(model, profile):
+    pid = sorted(
+        set(model.programs["program_id"])
+        - model.popular_programs
+    )[0]
+
+    original = model.rank(
+        profile, candidate_ids=[pid]
+    )[0]
+
+    adjusted = model.rank(
+        profile,
+        candidate_ids=[pid],
+        popularity_penalty=0.05
+    )[0]
+
+    assert adjusted["score"] == original["score"]
+    assert adjusted["popularity_penalty"] == 0

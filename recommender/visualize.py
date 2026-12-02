@@ -18,7 +18,7 @@ metrics = [
     "Popularity Exposure"
 ]
 
-colors = ["#94A3B8", "#3B82F6", "#F59E0B", "#16A34A"]
+colors = ["#94A3B8", "#3B82F6", "#F59E0B", "#16A34A", "#8B5CF6"]
 
 for metric in metrics:
 
@@ -37,6 +37,7 @@ for metric in metrics:
     )
 
     ax.set_ylabel(metric)
+    ax.tick_params(axis="x", labelrotation=15)
     ax.set_ylim(0, 1.1)
     ax.bar_label(bars, fmt="%.4f", padding=5)
     ax.grid(axis="y", alpha=0.2)

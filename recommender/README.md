@@ -61,7 +61,7 @@ Hybrid improvement over rankings-only baseline:
 
 ## Testing
 
-11 automated tests passed.
+13 automated tests passed.
 
 ## Integration Interface
 
@@ -71,7 +71,8 @@ HybridRecommender.rank(
     profile,
     candidate_ids=None,
     forecast_costs=None,
-    top_k=10
+    top_k=10,
+    popularity_penalty=0.0
 )
 
 Output: ranked programs with scores, tiers,
@@ -90,8 +91,31 @@ Evaluation uses held-out students and admission
 outcomes as a proxy for relevance.
 
 Real dataset integration, shared schema alignment,
-forecast integration, popularity bias mitigation
+forecast integration, real-data bias validation
 and final validation are pending.
 
 Synthetic evaluation results do not establish
 real-world admission prediction accuracy.
+
+
+## Popularity Bias Mitigation
+
+An optional penalty of 0.05 is applied to the
+10 most frequently applied-to programs.
+
+| Metric | Hybrid | Adjusted Hybrid |
+|---|---:|---:|
+| Precision@5 | 0.576 | 0.580 |
+| NDCG@5 | 0.8178 | 0.8180 |
+| Coverage | 0.84 | 0.86 |
+| Diversity | 0.7593 | 0.7533 |
+| Popularity Exposure | 0.2883 | 0.2523 |
+
+Popularity exposure decreased by 12.49%.
+Coverage increased by 2 percentage points.
+Precision improved slightly, while country
+diversity decreased slightly.
+
+The penalty is configurable and disabled by default.
+These are preliminary synthetic-data results,
+not proof of real-world fairness.

@@ -99,7 +99,8 @@ def evaluate():
         "Rankings-only",
         "Collaborative",
         "Content-based",
-        "Hybrid"
+        "Hybrid",
+        "Hybrid (Adjusted)"
     ]
 
     results = {method: [] for method in methods}
@@ -166,11 +167,22 @@ def evaluate():
             )
         ]
 
+        adjusted = [
+            row["program_id"]
+            for row in model.rank(
+                profile,
+                candidate_ids=candidate_ids,
+                top_k=K,
+                popularity_penalty=0.05
+            )
+        ]
+
         rankings = {
             "Rankings-only": baseline,
             "Collaborative": collaborative,
             "Content-based": content,
-            "Hybrid": hybrid
+            "Hybrid": hybrid,
+            "Hybrid (Adjusted)": adjusted
         }
 
         for method, ranked in rankings.items():

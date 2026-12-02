@@ -34,6 +34,14 @@
             "Diversity": 0.7593333333333334,
             "Popularity Exposure": 0.28833333333333333,
             "Coverage": 0.84
+        },
+        {
+            "Model": "Hybrid (Adjusted)",
+            "Precision@5": 0.58,
+            "NDCG@5": 0.8180005403909489,
+            "Diversity": 0.7533333333333333,
+            "Popularity Exposure": 0.25233333333333335,
+            "Coverage": 0.86
         }
     ]
 }

@@ -16,6 +16,12 @@ class HybridRecommender:
     def fit(self, students, programs, admissions):
         self.programs = programs.copy()
         self.cf.fit(students, admissions)
+        self.popular_programs = set(
+            admissions["program_id"]
+            .value_counts()
+            .head(10)
+            .index
+        )
         self.content.fit(programs)
         return self
 
@@ -28,7 +34,7 @@ class HybridRecommender:
         return "Reach"
 
     def rank(self, profile, candidate_ids=None,
-             forecast_costs=None, top_k=10):
+             forecast_costs=None, top_k=10, popularity_penalty=0.0):
 
         candidates = self.programs.copy()
         forecast_costs = forecast_costs or {}
@@ -100,6 +106,14 @@ class HybridRecommender:
                 0.10 * affordability
             )
 
+            penalty = (
+                popularity_penalty
+                if pid in self.popular_programs
+                else 0.0
+            )
+
+            hybrid_score = max(0.0, hybrid_score - penalty)
+
             tier = self.get_tier(cf_score)
 
             reasons = [
@@ -122,6 +136,7 @@ class HybridRecommender:
                 "affordability_score": round(affordability, 4),
                 "estimated_cost_usd": round(total_cost, 2),
                 "tier": tier,
+                "popularity_penalty": round(penalty, 4),
                 "reasons": reasons
             })
 
