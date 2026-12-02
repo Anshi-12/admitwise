@@ -1,0 +1,113 @@
+import pytest
+import pandas as pd
+from pathlib import Path
+
+from recommender.models.hybrid import HybridRecommender
+from recommender.evaluation import (
+    precision_at_k,
+    ndcg_at_k,
+    diversity
+)
+
+DATA = Path(__file__).resolve().parents[1] / "data"
+
+
+@pytest.fixture(scope="module")
+def model():
+    students = pd.read_csv(DATA / "students.csv")
+    programs = pd.read_csv(DATA / "programs.csv")
+    admissions = pd.read_csv(DATA / "admissions.csv")
+
+    return HybridRecommender().fit(
+        students, programs, admissions
+    )
+
+
+@pytest.fixture
+def profile():
+    return {
+        "gpa": 3.8,
+        "gre": 325,
+        "toefl": 110,
+        "budget_usd": 80000,
+        "field": "Data Science",
+        "interests": "AI machine learning statistics",
+        "countries": ["USA", "Canada", "UK",
+                      "Germany", "Australia"]
+    }
+
+
+def test_collaborative_score(model, profile):
+    score = model.cf.predict(profile, "MOCK_P002")
+    assert 0 <= score <= 1
+
+
+def test_content_embeddings(model):
+    assert model.content.embeddings.shape == (50, 384)
+
+
+def test_hybrid_recommendations(model, profile):
+    results = model.rank(profile)
+    assert len(results) > 0
+    assert len(results) <= 10
+
+    for result in results:
+        assert 0 <= result["score"] <= 1
+        assert result["reasons"]
+
+
+def test_budget_constraint(model, profile):
+    profile["budget_usd"] = 40000
+
+    results = model.rank(profile)
+    assert results
+
+    for result in results:
+        assert result["estimated_cost_usd"] <= 40000
+
+
+def test_tier_classification():
+    assert HybridRecommender.get_tier(0.30) == "Reach"
+    assert HybridRecommender.get_tier(0.50) == "Match"
+    assert HybridRecommender.get_tier(0.75) == "Safety"
+
+
+def test_ranking_order(model, profile):
+    results = model.rank(profile)
+
+    scores = [r["score"] for r in results]
+
+    assert scores == sorted(scores, reverse=True)
+
+
+def test_candidate_filter(model, profile):
+    results = model.rank(
+        profile,
+        candidate_ids=["MOCK_P002"]
+    )
+
+    assert len(results) == 1
+    assert results[0]["program_id"] == "MOCK_P002"
+
+
+def test_empty_candidates(model, profile):
+    assert model.rank(profile, candidate_ids=[]) == []
+
+
+def test_precision():
+    assert precision_at_k(
+        ["A", "B", "C"], {"A", "B"}, 3
+    ) == pytest.approx(2 / 3)
+
+
+def test_ndcg():
+    assert ndcg_at_k(
+        ["A", "B"], {"A", "B"}, 2
+    ) == pytest.approx(1.0)
+
+
+def test_diversity():
+    assert diversity(
+        ["A", "B"],
+        {"A": "USA", "B": "Canada"}
+    ) == 1.0

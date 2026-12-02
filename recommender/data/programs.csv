@@ -1,0 +1,51 @@
+program_id,university,program,country,field,ranking,min_gpa,tuition_usd,living_cost_usd,description
+MOCK_P001,Sample University 1,MS in Computer Science,USA,Computer Science,328,2.63,28024,12012,AI machine learning algorithms software
+MOCK_P002,Sample University 2,MS in Data Science,USA,Data Science,115,2.67,16717,19087,statistics analytics deep learning data mining
+MOCK_P003,Sample University 3,MS in Business,USA,Business,380,3.57,15697,17674,finance management marketing economics
+MOCK_P004,Sample University 4,MS in Engineering,USA,Engineering,217,2.54,16140,11582,robotics automation systems design
+MOCK_P005,Sample University 5,MS in Cybersecurity,USA,Cybersecurity,120,3.11,11739,17195,network security cryptography privacy
+MOCK_P006,Sample University 6,MS in Computer Science,Canada,Computer Science,102,3.36,45713,14873,AI machine learning algorithms software
+MOCK_P007,Sample University 7,MS in Data Science,Canada,Data Science,113,3.04,28231,8106,statistics analytics deep learning data mining
+MOCK_P008,Sample University 8,MS in Business,Canada,Business,389,3.47,37696,13574,finance management marketing economics
+MOCK_P009,Sample University 9,MS in Engineering,Canada,Engineering,143,2.69,32059,9674,robotics automation systems design
+MOCK_P010,Sample University 10,MS in Cybersecurity,Canada,Cybersecurity,48,2.96,33526,13635,network security cryptography privacy
+MOCK_P011,Sample University 11,MS in Computer Science,UK,Computer Science,310,2.82,12847,19955,AI machine learning algorithms software
+MOCK_P012,Sample University 12,MS in Data Science,UK,Data Science,236,3.14,34807,9291,statistics analytics deep learning data mining
+MOCK_P013,Sample University 13,MS in Business,UK,Business,283,2.85,33700,17459,finance management marketing economics
+MOCK_P014,Sample University 14,MS in Engineering,UK,Engineering,99,3.35,13003,18834,robotics automation systems design
+MOCK_P015,Sample University 15,MS in Cybersecurity,UK,Cybersecurity,117,3.43,15229,11814,network security cryptography privacy
+MOCK_P016,Sample University 16,MS in Computer Science,Germany,Computer Science,444,2.62,28217,15428,AI machine learning algorithms software
+MOCK_P017,Sample University 17,MS in Data Science,Germany,Data Science,326,3.5,20659,14065,statistics analytics deep learning data mining
+MOCK_P018,Sample University 18,MS in Business,Germany,Business,182,2.75,27496,19498,finance management marketing economics
+MOCK_P019,Sample University 19,MS in Engineering,Germany,Engineering,480,3.32,14679,17980,robotics automation systems design
+MOCK_P020,Sample University 20,MS in Cybersecurity,Germany,Cybersecurity,326,2.71,26043,10677,network security cryptography privacy
+MOCK_P021,Sample University 21,MS in Computer Science,Australia,Computer Science,237,2.96,46500,11598,AI machine learning algorithms software
+MOCK_P022,Sample University 22,MS in Data Science,Australia,Data Science,351,2.89,13665,11752,statistics analytics deep learning data mining
+MOCK_P023,Sample University 23,MS in Business,Australia,Business,421,2.54,30673,14572,finance management marketing economics
+MOCK_P024,Sample University 24,MS in Engineering,Australia,Engineering,138,2.58,47170,19762,robotics automation systems design
+MOCK_P025,Sample University 25,MS in Cybersecurity,Australia,Cybersecurity,162,2.76,42717,14482,network security cryptography privacy
+MOCK_P026,Sample University 26,MS in Computer Science,USA,Computer Science,453,3.6,40071,10340,AI machine learning algorithms software
+MOCK_P027,Sample University 27,MS in Data Science,USA,Data Science,136,2.67,46789,16830,statistics analytics deep learning data mining
+MOCK_P028,Sample University 28,MS in Business,USA,Business,135,3.4,38077,17560,finance management marketing economics
+MOCK_P029,Sample University 29,MS in Engineering,USA,Engineering,205,2.93,19065,16348,robotics automation systems design
+MOCK_P030,Sample University 30,MS in Cybersecurity,USA,Cybersecurity,253,2.61,13087,9796,network security cryptography privacy
+MOCK_P031,Sample University 31,MS in Computer Science,Canada,Computer Science,79,3.25,37666,17771,AI machine learning algorithms software
+MOCK_P032,Sample University 32,MS in Data Science,Canada,Data Science,33,2.96,49052,15668,statistics analytics deep learning data mining
+MOCK_P033,Sample University 33,MS in Business,Canada,Business,271,2.8,46256,8188,finance management marketing economics
+MOCK_P034,Sample University 34,MS in Engineering,Canada,Engineering,349,3.36,45190,12371,robotics automation systems design
+MOCK_P035,Sample University 35,MS in Cybersecurity,Canada,Cybersecurity,394,3.27,17310,12808,network security cryptography privacy
+MOCK_P036,Sample University 36,MS in Computer Science,UK,Computer Science,223,2.69,10212,19830,AI machine learning algorithms software
+MOCK_P037,Sample University 37,MS in Data Science,UK,Data Science,449,3.36,42806,10927,statistics analytics deep learning data mining
+MOCK_P038,Sample University 38,MS in Business,UK,Business,260,3.6,29558,18468,finance management marketing economics
+MOCK_P039,Sample University 39,MS in Engineering,UK,Engineering,260,3.23,20016,14126,robotics automation systems design
+MOCK_P040,Sample University 40,MS in Cybersecurity,UK,Cybersecurity,391,2.69,44757,8009,network security cryptography privacy
+MOCK_P041,Sample University 41,MS in Computer Science,Germany,Computer Science,307,2.89,11276,9832,AI machine learning algorithms software
+MOCK_P042,Sample University 42,MS in Data Science,Germany,Data Science,476,2.94,30153,11923,statistics analytics deep learning data mining
+MOCK_P043,Sample University 43,MS in Business,Germany,Business,30,2.79,47182,9290,finance management marketing economics
+MOCK_P044,Sample University 44,MS in Engineering,Germany,Engineering,44,3.38,14535,16727,robotics automation systems design
+MOCK_P045,Sample University 45,MS in Cybersecurity,Germany,Cybersecurity,393,2.65,41148,17007,network security cryptography privacy
+MOCK_P046,Sample University 46,MS in Computer Science,Australia,Computer Science,85,2.82,49753,14932,AI machine learning algorithms software
+MOCK_P047,Sample University 47,MS in Data Science,Australia,Data Science,494,2.75,45343,19959,statistics analytics deep learning data mining
+MOCK_P048,Sample University 48,MS in Business,Australia,Business,354,2.74,30428,14537,finance management marketing economics
+MOCK_P049,Sample University 49,MS in Engineering,Australia,Engineering,344,3.28,38711,16479,robotics automation systems design
+MOCK_P050,Sample University 50,MS in Cybersecurity,Australia,Cybersecurity,232,2.65,24725,9049,network security cryptography privacy
