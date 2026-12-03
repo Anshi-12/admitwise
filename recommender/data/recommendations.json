@@ -1,0 +1,182 @@
+[
+    {
+        "program_id": "MOCK_P027",
+        "university": "Sample University 27",
+        "program": "MS in Data Science",
+        "country": "USA",
+        "score": 0.6771,
+        "cf_score": 0.8734,
+        "content_score": 0.5036,
+        "affordability_score": 0.2048,
+        "estimated_cost_usd": 63619.0,
+        "tier": "Safety",
+        "reasons": [
+            "Estimated admission score: 87.3%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $63,619",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P022",
+        "university": "Sample University 22",
+        "program": "MS in Data Science",
+        "country": "Australia",
+        "score": 0.6412,
+        "cf_score": 0.7213,
+        "content_score": 0.5036,
+        "affordability_score": 0.6823,
+        "estimated_cost_usd": 25417.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 72.1%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $25,417",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P042",
+        "university": "Sample University 42",
+        "program": "MS in Data Science",
+        "country": "Germany",
+        "score": 0.6117,
+        "cf_score": 0.7055,
+        "content_score": 0.5036,
+        "affordability_score": 0.474,
+        "estimated_cost_usd": 42076.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 70.5%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $42,076",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P032",
+        "university": "Sample University 32",
+        "program": "MS in Data Science",
+        "country": "Canada",
+        "score": 0.591,
+        "cf_score": 0.7193,
+        "content_score": 0.5036,
+        "affordability_score": 0.191,
+        "estimated_cost_usd": 64720.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 71.9%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $64,720",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P002",
+        "university": "Sample University 2",
+        "program": "MS in Data Science",
+        "country": "USA",
+        "score": 0.5847,
+        "cf_score": 0.6421,
+        "content_score": 0.5036,
+        "affordability_score": 0.5524,
+        "estimated_cost_usd": 35804.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 64.2%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $35,804",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P007",
+        "university": "Sample University 7",
+        "program": "MS in Data Science",
+        "country": "Canada",
+        "score": 0.5836,
+        "cf_score": 0.6414,
+        "content_score": 0.5036,
+        "affordability_score": 0.5458,
+        "estimated_cost_usd": 36337.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 64.1%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $36,337",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P047",
+        "university": "Sample University 47",
+        "program": "MS in Data Science",
+        "country": "Australia",
+        "score": 0.5737,
+        "cf_score": 0.6893,
+        "content_score": 0.5036,
+        "affordability_score": 0.1837,
+        "estimated_cost_usd": 65302.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 68.9%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $65,302",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P012",
+        "university": "Sample University 12",
+        "program": "MS in Data Science",
+        "country": "UK",
+        "score": 0.5635,
+        "cf_score": 0.6225,
+        "content_score": 0.5036,
+        "affordability_score": 0.4488,
+        "estimated_cost_usd": 44098.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 62.2%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $44,098",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P017",
+        "university": "Sample University 17",
+        "program": "MS in Data Science",
+        "country": "Germany",
+        "score": 0.5113,
+        "cf_score": 0.5063,
+        "content_score": 0.5036,
+        "affordability_score": 0.5659,
+        "estimated_cost_usd": 34724.0,
+        "tier": "Match",
+        "reasons": [
+            "Estimated admission score: 50.6%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $34,724",
+            "Within student budget"
+        ]
+    },
+    {
+        "program_id": "MOCK_P037",
+        "university": "Sample University 37",
+        "program": "MS in Data Science",
+        "country": "UK",
+        "score": 0.4683,
+        "cf_score": 0.4713,
+        "content_score": 0.5036,
+        "affordability_score": 0.3283,
+        "estimated_cost_usd": 53733.0,
+        "tier": "Reach",
+        "reasons": [
+            "Estimated admission score: 47.1%",
+            "Interest similarity: 50.4%",
+            "Estimated cost: $53,733",
+            "Within student budget"
+        ]
+    }
+]
