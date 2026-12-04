@@ -1,47 +1,47 @@
 {
-    "data_type": "synthetic",
-    "evaluated_students": 50,
-    "skipped_students": 10,
+    "data_type": "real_programs_synthetic_admissions",
+    "evaluated_students": 49,
+    "skipped_students": 11,
     "metrics": [
         {
-            "Model": "Rankings-only",
-            "Precision@5": 0.516,
-            "NDCG@5": 0.7197625177563739,
-            "Diversity": 0.7653333333333332,
-            "Popularity Exposure": 0.2843333333333334,
-            "Coverage": 0.76
+            "Model": "Tuition-only",
+            "Precision@5": 0.4326530612244899,
+            "NDCG@5": 0.7906928130347681,
+            "Diversity": 0.4646258503401361,
+            "Popularity Exposure": 0.36054421768707484,
+            "Coverage": 0.65
         },
         {
             "Model": "Collaborative",
-            "Precision@5": 0.5760000000000001,
-            "NDCG@5": 0.8249728278084224,
-            "Diversity": 0.7553333333333333,
-            "Popularity Exposure": 0.29233333333333333,
-            "Coverage": 0.8
+            "Precision@5": 0.44897959183673475,
+            "NDCG@5": 0.8662845939548324,
+            "Diversity": 0.4829931972789116,
+            "Popularity Exposure": 0.4095238095238095,
+            "Coverage": 0.7
         },
         {
             "Model": "Content-based",
-            "Precision@5": 0.564,
-            "NDCG@5": 0.793182983692044,
-            "Diversity": 0.7553333333333332,
-            "Popularity Exposure": 0.26833333333333337,
-            "Coverage": 0.88
+            "Precision@5": 0.42040816326530617,
+            "NDCG@5": 0.8529050907815711,
+            "Diversity": 0.4952380952380953,
+            "Popularity Exposure": 0.3891156462585033,
+            "Coverage": 0.7
         },
         {
             "Model": "Hybrid",
-            "Precision@5": 0.576,
-            "NDCG@5": 0.8178308080139185,
-            "Diversity": 0.7593333333333334,
-            "Popularity Exposure": 0.28833333333333333,
-            "Coverage": 0.84
+            "Precision@5": 0.42040816326530617,
+            "NDCG@5": 0.842802238323875,
+            "Diversity": 0.48095238095238096,
+            "Popularity Exposure": 0.3850340136054421,
+            "Coverage": 0.7
         },
         {
             "Model": "Hybrid (Adjusted)",
-            "Precision@5": 0.58,
-            "NDCG@5": 0.8180005403909489,
-            "Diversity": 0.7533333333333333,
-            "Popularity Exposure": 0.25233333333333335,
-            "Coverage": 0.86
+            "Precision@5": 0.42448979591836744,
+            "NDCG@5": 0.847624109749863,
+            "Diversity": 0.4768707482993198,
+            "Popularity Exposure": 0.3687074829931973,
+            "Coverage": 0.7
         }
     ]
 }

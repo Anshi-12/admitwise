@@ -79,9 +79,9 @@ def evaluate():
         "program_id"
     )["country"].to_dict()
 
-    ranking_map = programs.set_index(
+    tuition_map = programs.set_index(
         "program_id"
-    )["ranking"].to_dict()
+    )["tuition_usd"].to_dict()
 
     costs = (
         programs.set_index("program_id")["tuition_usd"]
@@ -96,7 +96,7 @@ def evaluate():
     )
 
     methods = [
-        "Rankings-only",
+        "Tuition-only",
         "Collaborative",
         "Content-based",
         "Hybrid",
@@ -141,7 +141,7 @@ def evaluate():
 
         baseline = sorted(
             candidate_ids,
-            key=lambda pid: (ranking_map[pid], pid)
+            key=lambda pid: (tuition_map[pid], pid)
         )[:K]
 
         collaborative = [
@@ -178,7 +178,7 @@ def evaluate():
         ]
 
         rankings = {
-            "Rankings-only": baseline,
+            "Tuition-only": baseline,
             "Collaborative": collaborative,
             "Content-based": content,
             "Hybrid": hybrid,
@@ -250,7 +250,7 @@ def evaluate():
 
     with open(DATA / "evaluation_results.json", "w") as f:
         json.dump({
-            "data_type": "synthetic",
+            "data_type": "real_programs_synthetic_admissions",
             "evaluated_students": evaluated,
             "skipped_students": skipped,
             "metrics": summary

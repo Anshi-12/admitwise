@@ -24,12 +24,12 @@ def model():
 
 
 @pytest.fixture
-def profile():
+def profile(model):
     return {
         "gpa": 3.8,
         "gre": 325,
         "toefl": 110,
-        "budget_usd": 80000,
+        "budget_usd": float((model.programs["tuition_usd"] + model.programs["living_cost_usd"]).max()) + 1000,
         "field": "Data Science",
         "interests": "AI machine learning statistics",
         "countries": ["USA", "Canada", "UK",
@@ -38,12 +38,12 @@ def profile():
 
 
 def test_collaborative_score(model, profile):
-    score = model.cf.predict(profile, "MOCK_P002")
+    score = model.cf.predict(profile, model.programs.iloc[0]["program_id"])
     assert 0 <= score <= 1
 
 
 def test_content_embeddings(model):
-    assert model.content.embeddings.shape == (50, 384)
+    assert model.content.embeddings.shape == (len(model.programs), 384)
 
 
 def test_hybrid_recommendations(model, profile):
@@ -57,13 +57,18 @@ def test_hybrid_recommendations(model, profile):
 
 
 def test_budget_constraint(model, profile):
-    profile["budget_usd"] = 40000
+    eligible = model.programs[
+        model.programs["field"] == profile["field"]
+    ]
+    profile["budget_usd"] = float(
+        (eligible["tuition_usd"] + eligible["living_cost_usd"]).min()
+    )
 
     results = model.rank(profile)
     assert results
 
     for result in results:
-        assert result["estimated_cost_usd"] <= 40000
+        assert result["estimated_cost_usd"] <= profile["budget_usd"] + 0.01
 
 
 def test_tier_classification():
@@ -83,11 +88,11 @@ def test_ranking_order(model, profile):
 def test_candidate_filter(model, profile):
     results = model.rank(
         profile,
-        candidate_ids=["MOCK_P002"]
+        candidate_ids=[model.programs.iloc[0]["program_id"]]
     )
 
     assert len(results) == 1
-    assert results[0]["program_id"] == "MOCK_P002"
+    assert results[0]["program_id"] == model.programs.iloc[0]["program_id"]
 
 
 def test_empty_candidates(model, profile):

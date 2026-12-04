@@ -1,301 +1,301 @@
 student_id,gpa,gre,toefl,budget_usd,field,interests,country
-S0001,2.53,325,94,58564,Business,finance management marketing economics,Canada
-S0002,2.61,330,83,35003,Computer Science,AI machine learning algorithms software,USA
-S0003,3.79,294,112,35597,Computer Science,AI machine learning algorithms software,UK
-S0004,2.82,298,116,57762,Engineering,robotics automation systems design,Germany
-S0005,3.68,316,92,26181,Data Science,statistics analytics deep learning data mining,USA
-S0006,3.03,316,109,76612,Engineering,robotics automation systems design,USA
-S0007,2.59,336,101,72467,Computer Science,AI machine learning algorithms software,USA
-S0008,2.79,324,108,29186,Data Science,statistics analytics deep learning data mining,Germany
-S0009,2.92,305,84,49041,Data Science,statistics analytics deep learning data mining,Australia
-S0010,2.58,324,80,26112,Computer Science,AI machine learning algorithms software,Canada
-S0011,3.11,320,93,76665,Data Science,statistics analytics deep learning data mining,Germany
-S0012,2.75,290,104,37380,Computer Science,AI machine learning algorithms software,Germany
-S0013,3.13,336,115,63376,Business,finance management marketing economics,Germany
-S0014,2.78,303,83,57957,Data Science,statistics analytics deep learning data mining,Australia
-S0015,3.62,293,83,58284,Computer Science,AI machine learning algorithms software,Germany
-S0016,3.88,323,90,23727,Cybersecurity,network security cryptography privacy,Australia
-S0017,3.78,294,118,24453,Computer Science,AI machine learning algorithms software,Canada
-S0018,2.68,326,95,57940,Engineering,robotics automation systems design,Australia
-S0019,3.43,316,117,57042,Computer Science,AI machine learning algorithms software,Australia
-S0020,3.9,303,100,35642,Business,finance management marketing economics,UK
-S0021,2.7,331,99,49964,Engineering,robotics automation systems design,UK
-S0022,2.51,329,116,26552,Computer Science,AI machine learning algorithms software,USA
-S0023,2.82,306,88,42872,Cybersecurity,network security cryptography privacy,USA
-S0024,3.05,300,108,74640,Data Science,statistics analytics deep learning data mining,Australia
-S0025,3.42,331,113,20512,Business,finance management marketing economics,Australia
-S0026,3.9,296,88,37332,Business,finance management marketing economics,USA
-S0027,3.61,299,97,38465,Computer Science,AI machine learning algorithms software,Australia
-S0028,3.58,303,120,75896,Data Science,statistics analytics deep learning data mining,UK
-S0029,3.23,293,85,61568,Cybersecurity,network security cryptography privacy,Germany
-S0030,2.57,311,88,61753,Business,finance management marketing economics,UK
-S0031,3.61,325,107,56759,Data Science,statistics analytics deep learning data mining,USA
-S0032,2.61,334,89,55755,Computer Science,AI machine learning algorithms software,USA
-S0033,3.37,299,107,28352,Business,finance management marketing economics,USA
-S0034,3.05,340,82,78911,Business,finance management marketing economics,UK
-S0035,3.52,332,86,43178,Data Science,statistics analytics deep learning data mining,Australia
-S0036,3.96,337,89,35514,Engineering,robotics automation systems design,Canada
-S0037,3.82,291,91,68271,Data Science,statistics analytics deep learning data mining,UK
-S0038,3.7,337,95,37485,Engineering,robotics automation systems design,Canada
-S0039,3.07,292,110,34577,Computer Science,AI machine learning algorithms software,Canada
-S0040,3.02,340,94,34609,Engineering,robotics automation systems design,USA
-S0041,3.1,307,84,70680,Data Science,statistics analytics deep learning data mining,UK
-S0042,3.46,315,114,41702,Business,finance management marketing economics,USA
-S0043,3.82,306,91,58049,Computer Science,AI machine learning algorithms software,UK
-S0044,2.66,317,102,67745,Computer Science,AI machine learning algorithms software,UK
-S0045,3.41,322,87,45244,Engineering,robotics automation systems design,Australia
-S0046,2.88,335,107,20110,Data Science,statistics analytics deep learning data mining,Australia
-S0047,3.53,337,92,43869,Cybersecurity,network security cryptography privacy,Germany
-S0048,3.92,311,119,40572,Computer Science,AI machine learning algorithms software,USA
-S0049,3.26,332,106,41376,Business,finance management marketing economics,Germany
-S0050,3.33,302,106,63576,Business,finance management marketing economics,Germany
-S0051,3.42,309,105,55909,Data Science,statistics analytics deep learning data mining,USA
-S0052,2.93,317,117,59758,Business,finance management marketing economics,UK
-S0053,3.16,333,93,53500,Engineering,robotics automation systems design,Germany
-S0054,3.49,308,112,63506,Data Science,statistics analytics deep learning data mining,Australia
-S0055,2.64,338,95,64092,Business,finance management marketing economics,UK
-S0056,3.71,299,81,23028,Data Science,statistics analytics deep learning data mining,Canada
-S0057,3.42,339,84,49846,Engineering,robotics automation systems design,Germany
-S0058,2.79,334,104,52399,Cybersecurity,network security cryptography privacy,Germany
-S0059,2.72,334,80,78501,Data Science,statistics analytics deep learning data mining,USA
-S0060,2.83,334,113,50444,Engineering,robotics automation systems design,USA
-S0061,2.87,297,109,28738,Cybersecurity,network security cryptography privacy,Germany
-S0062,3.98,328,100,69496,Cybersecurity,network security cryptography privacy,Germany
-S0063,3.72,322,107,74432,Cybersecurity,network security cryptography privacy,Australia
-S0064,3.85,337,110,49495,Engineering,robotics automation systems design,UK
-S0065,3.76,307,113,51758,Data Science,statistics analytics deep learning data mining,Canada
-S0066,3.16,335,98,35367,Business,finance management marketing economics,UK
-S0067,2.98,324,85,29068,Business,finance management marketing economics,Canada
-S0068,3.07,299,93,24209,Data Science,statistics analytics deep learning data mining,Germany
-S0069,3.0,319,106,24080,Engineering,robotics automation systems design,Canada
-S0070,3.08,339,117,65581,Engineering,robotics automation systems design,USA
-S0071,3.07,290,102,39569,Cybersecurity,network security cryptography privacy,Germany
-S0072,3.31,337,114,72420,Engineering,robotics automation systems design,Australia
-S0073,3.23,307,107,51827,Data Science,statistics analytics deep learning data mining,USA
-S0074,3.0,333,105,67459,Engineering,robotics automation systems design,Canada
-S0075,3.88,329,114,21767,Engineering,robotics automation systems design,Germany
-S0076,3.35,291,85,62123,Cybersecurity,network security cryptography privacy,Germany
-S0077,3.8,301,83,37049,Data Science,statistics analytics deep learning data mining,Germany
-S0078,2.82,310,101,69887,Business,finance management marketing economics,Germany
-S0079,3.63,316,96,74716,Business,finance management marketing economics,USA
-S0080,2.53,324,83,42935,Engineering,robotics automation systems design,Canada
-S0081,3.67,331,82,69429,Computer Science,AI machine learning algorithms software,USA
-S0082,2.8,291,119,29986,Data Science,statistics analytics deep learning data mining,Canada
-S0083,3.21,297,116,34284,Data Science,statistics analytics deep learning data mining,Germany
-S0084,3.65,300,118,59796,Business,finance management marketing economics,USA
-S0085,3.95,296,117,21682,Data Science,statistics analytics deep learning data mining,UK
-S0086,3.52,314,105,66859,Cybersecurity,network security cryptography privacy,Canada
-S0087,3.39,330,95,26678,Computer Science,AI machine learning algorithms software,UK
-S0088,3.71,340,116,71290,Cybersecurity,network security cryptography privacy,USA
-S0089,3.3,332,103,24519,Business,finance management marketing economics,Australia
-S0090,2.52,316,111,26916,Business,finance management marketing economics,Germany
-S0091,3.45,319,89,48540,Business,finance management marketing economics,Canada
-S0092,3.95,307,119,72966,Cybersecurity,network security cryptography privacy,Australia
-S0093,3.2,336,117,37589,Engineering,robotics automation systems design,UK
-S0094,3.75,295,97,77778,Data Science,statistics analytics deep learning data mining,Germany
-S0095,3.63,326,119,63790,Data Science,statistics analytics deep learning data mining,Germany
-S0096,2.54,310,91,51952,Business,finance management marketing economics,Canada
-S0097,3.7,311,97,77692,Business,finance management marketing economics,Australia
-S0098,3.33,323,92,25610,Business,finance management marketing economics,Canada
-S0099,3.23,338,95,65259,Engineering,robotics automation systems design,Germany
-S0100,3.17,291,85,39283,Engineering,robotics automation systems design,Canada
-S0101,3.54,309,117,44184,Engineering,robotics automation systems design,Germany
-S0102,3.3,317,115,41678,Cybersecurity,network security cryptography privacy,UK
-S0103,2.91,306,94,27907,Engineering,robotics automation systems design,Canada
-S0104,2.68,324,91,32552,Business,finance management marketing economics,Canada
-S0105,2.91,327,113,59111,Engineering,robotics automation systems design,UK
-S0106,3.75,308,94,43650,Computer Science,AI machine learning algorithms software,Canada
-S0107,2.52,324,88,37977,Business,finance management marketing economics,USA
-S0108,3.33,334,88,61803,Computer Science,AI machine learning algorithms software,Germany
-S0109,3.81,326,98,50762,Computer Science,AI machine learning algorithms software,Germany
-S0110,3.01,293,96,76473,Engineering,robotics automation systems design,Germany
-S0111,3.73,315,111,24855,Computer Science,AI machine learning algorithms software,Australia
-S0112,2.73,326,99,25582,Computer Science,AI machine learning algorithms software,Canada
-S0113,3.34,316,118,59067,Computer Science,AI machine learning algorithms software,Australia
-S0114,3.66,314,108,79539,Data Science,statistics analytics deep learning data mining,Germany
-S0115,3.79,317,99,57265,Business,finance management marketing economics,Australia
-S0116,3.41,337,86,69986,Computer Science,AI machine learning algorithms software,Canada
-S0117,2.9,295,90,35719,Data Science,statistics analytics deep learning data mining,Canada
-S0118,2.61,290,106,49524,Cybersecurity,network security cryptography privacy,Australia
-S0119,2.94,304,98,66331,Engineering,robotics automation systems design,UK
-S0120,2.61,304,96,71631,Engineering,robotics automation systems design,Australia
-S0121,3.14,324,94,62443,Data Science,statistics analytics deep learning data mining,Canada
-S0122,3.74,294,83,30873,Business,finance management marketing economics,UK
-S0123,3.62,326,98,48780,Cybersecurity,network security cryptography privacy,USA
-S0124,3.53,334,105,37841,Engineering,robotics automation systems design,Australia
-S0125,3.24,295,118,22612,Cybersecurity,network security cryptography privacy,Germany
-S0126,3.41,291,85,35002,Business,finance management marketing economics,Australia
-S0127,3.93,338,97,57764,Cybersecurity,network security cryptography privacy,USA
-S0128,3.21,331,108,38229,Data Science,statistics analytics deep learning data mining,Canada
-S0129,3.15,321,85,50802,Cybersecurity,network security cryptography privacy,UK
-S0130,3.0,332,86,76212,Engineering,robotics automation systems design,Canada
-S0131,3.12,321,98,63423,Business,finance management marketing economics,Germany
-S0132,2.56,295,100,36541,Cybersecurity,network security cryptography privacy,UK
-S0133,3.96,315,112,74062,Computer Science,AI machine learning algorithms software,USA
-S0134,3.19,293,92,53976,Cybersecurity,network security cryptography privacy,UK
-S0135,3.63,330,108,69806,Cybersecurity,network security cryptography privacy,USA
-S0136,2.9,298,98,48712,Data Science,statistics analytics deep learning data mining,Germany
-S0137,2.54,330,118,72383,Computer Science,AI machine learning algorithms software,Canada
-S0138,2.97,290,115,46738,Data Science,statistics analytics deep learning data mining,USA
-S0139,3.99,297,109,27698,Data Science,statistics analytics deep learning data mining,Canada
-S0140,3.9,308,112,66229,Engineering,robotics automation systems design,UK
-S0141,3.75,320,95,49935,Engineering,robotics automation systems design,Australia
-S0142,3.08,328,112,68909,Data Science,statistics analytics deep learning data mining,Canada
-S0143,2.91,340,106,42274,Computer Science,AI machine learning algorithms software,Australia
-S0144,3.73,308,99,74884,Business,finance management marketing economics,Australia
-S0145,4.0,321,89,49264,Cybersecurity,network security cryptography privacy,Australia
-S0146,3.02,325,114,44720,Engineering,robotics automation systems design,Germany
-S0147,3.8,334,95,57473,Business,finance management marketing economics,Germany
-S0148,3.78,316,82,40852,Data Science,statistics analytics deep learning data mining,Germany
-S0149,3.08,332,89,52461,Engineering,robotics automation systems design,USA
-S0150,3.25,327,101,76996,Data Science,statistics analytics deep learning data mining,USA
-S0151,2.65,319,80,67346,Engineering,robotics automation systems design,Canada
-S0152,3.81,299,84,50768,Engineering,robotics automation systems design,UK
-S0153,3.43,315,85,75821,Business,finance management marketing economics,UK
-S0154,3.07,310,120,67101,Cybersecurity,network security cryptography privacy,Germany
-S0155,2.55,294,95,61363,Cybersecurity,network security cryptography privacy,UK
-S0156,3.62,317,86,69831,Data Science,statistics analytics deep learning data mining,USA
-S0157,2.75,309,81,23014,Engineering,robotics automation systems design,UK
-S0158,2.94,313,107,29540,Computer Science,AI machine learning algorithms software,Canada
-S0159,3.12,333,91,31140,Cybersecurity,network security cryptography privacy,Canada
-S0160,3.41,314,119,64769,Computer Science,AI machine learning algorithms software,Canada
-S0161,3.87,299,94,50221,Engineering,robotics automation systems design,UK
-S0162,2.88,290,109,79061,Engineering,robotics automation systems design,UK
-S0163,2.74,318,102,58507,Cybersecurity,network security cryptography privacy,UK
-S0164,3.54,319,99,33055,Engineering,robotics automation systems design,Germany
-S0165,2.66,314,116,43524,Engineering,robotics automation systems design,Australia
-S0166,3.99,308,81,74397,Business,finance management marketing economics,Germany
-S0167,2.51,333,83,79678,Business,finance management marketing economics,Australia
-S0168,3.75,308,94,59784,Engineering,robotics automation systems design,UK
-S0169,3.45,329,96,64417,Data Science,statistics analytics deep learning data mining,Canada
-S0170,3.86,331,82,40246,Computer Science,AI machine learning algorithms software,Germany
-S0171,3.37,336,88,25906,Computer Science,AI machine learning algorithms software,UK
-S0172,3.62,301,92,28661,Business,finance management marketing economics,Australia
-S0173,3.3,307,90,36840,Business,finance management marketing economics,Germany
-S0174,3.62,311,87,50692,Business,finance management marketing economics,USA
-S0175,3.63,304,105,75426,Data Science,statistics analytics deep learning data mining,Australia
-S0176,2.64,315,80,37331,Business,finance management marketing economics,Australia
-S0177,3.18,333,96,58309,Computer Science,AI machine learning algorithms software,Germany
-S0178,2.66,304,110,21640,Business,finance management marketing economics,Australia
-S0179,2.99,329,94,62444,Cybersecurity,network security cryptography privacy,USA
-S0180,3.86,309,106,27646,Engineering,robotics automation systems design,Canada
-S0181,3.92,309,111,27610,Computer Science,AI machine learning algorithms software,USA
-S0182,3.83,298,104,49729,Data Science,statistics analytics deep learning data mining,UK
-S0183,3.13,337,89,78026,Cybersecurity,network security cryptography privacy,Germany
-S0184,3.75,329,106,38333,Computer Science,AI machine learning algorithms software,USA
-S0185,2.83,318,95,76062,Business,finance management marketing economics,UK
-S0186,3.97,313,114,79093,Computer Science,AI machine learning algorithms software,UK
-S0187,3.1,302,87,75576,Computer Science,AI machine learning algorithms software,Germany
-S0188,3.49,331,120,59134,Computer Science,AI machine learning algorithms software,USA
-S0189,3.68,305,88,71575,Computer Science,AI machine learning algorithms software,Australia
-S0190,2.6,338,115,33576,Data Science,statistics analytics deep learning data mining,Australia
-S0191,3.72,304,101,70749,Data Science,statistics analytics deep learning data mining,Canada
-S0192,2.5,299,88,55403,Cybersecurity,network security cryptography privacy,UK
-S0193,2.66,291,88,20973,Data Science,statistics analytics deep learning data mining,UK
-S0194,3.38,291,91,37391,Data Science,statistics analytics deep learning data mining,USA
-S0195,3.61,323,87,68867,Data Science,statistics analytics deep learning data mining,USA
-S0196,3.17,313,112,58906,Engineering,robotics automation systems design,USA
-S0197,3.26,329,82,67660,Engineering,robotics automation systems design,Australia
-S0198,3.19,291,83,51390,Business,finance management marketing economics,Germany
-S0199,3.53,321,108,24816,Engineering,robotics automation systems design,USA
-S0200,3.41,294,88,38023,Business,finance management marketing economics,Australia
-S0201,3.32,310,104,59150,Cybersecurity,network security cryptography privacy,Australia
-S0202,3.18,328,107,26499,Business,finance management marketing economics,USA
-S0203,3.58,303,107,49593,Cybersecurity,network security cryptography privacy,Canada
-S0204,3.01,319,105,47262,Engineering,robotics automation systems design,USA
-S0205,3.14,332,96,44530,Business,finance management marketing economics,Canada
-S0206,2.6,295,85,48303,Engineering,robotics automation systems design,USA
-S0207,3.72,325,83,58434,Business,finance management marketing economics,Australia
-S0208,2.99,297,106,43173,Cybersecurity,network security cryptography privacy,Germany
-S0209,3.95,328,99,43045,Computer Science,AI machine learning algorithms software,USA
-S0210,3.26,299,110,34696,Cybersecurity,network security cryptography privacy,USA
-S0211,3.77,313,87,69978,Business,finance management marketing economics,UK
-S0212,2.84,317,115,70294,Cybersecurity,network security cryptography privacy,Australia
-S0213,3.51,325,81,59911,Cybersecurity,network security cryptography privacy,UK
-S0214,2.77,334,99,42270,Computer Science,AI machine learning algorithms software,UK
-S0215,2.77,299,116,63079,Computer Science,AI machine learning algorithms software,Germany
-S0216,2.71,330,81,26013,Computer Science,AI machine learning algorithms software,Australia
-S0217,3.06,319,101,30315,Data Science,statistics analytics deep learning data mining,UK
-S0218,3.58,339,116,59074,Business,finance management marketing economics,USA
-S0219,2.73,338,119,23261,Computer Science,AI machine learning algorithms software,USA
-S0220,3.16,317,111,59785,Business,finance management marketing economics,Germany
-S0221,2.91,338,112,27459,Engineering,robotics automation systems design,UK
-S0222,2.67,333,117,51891,Engineering,robotics automation systems design,Australia
-S0223,2.57,315,118,23590,Business,finance management marketing economics,USA
-S0224,2.95,303,88,70080,Data Science,statistics analytics deep learning data mining,UK
-S0225,2.99,290,111,68956,Business,finance management marketing economics,Germany
-S0226,2.69,324,94,52785,Data Science,statistics analytics deep learning data mining,Australia
-S0227,2.61,337,82,48588,Business,finance management marketing economics,USA
-S0228,3.88,310,116,48133,Engineering,robotics automation systems design,Australia
-S0229,3.56,316,98,27548,Engineering,robotics automation systems design,Germany
-S0230,3.95,300,119,50152,Computer Science,AI machine learning algorithms software,UK
-S0231,3.16,296,95,48552,Computer Science,AI machine learning algorithms software,Australia
-S0232,3.29,315,99,68877,Engineering,robotics automation systems design,UK
-S0233,3.0,300,84,53455,Data Science,statistics analytics deep learning data mining,USA
-S0234,3.26,339,102,43009,Cybersecurity,network security cryptography privacy,Canada
-S0235,2.65,306,92,31370,Data Science,statistics analytics deep learning data mining,Australia
-S0236,3.64,331,84,31609,Data Science,statistics analytics deep learning data mining,Germany
-S0237,3.63,338,117,49419,Engineering,robotics automation systems design,Australia
-S0238,2.98,330,100,29893,Cybersecurity,network security cryptography privacy,Germany
-S0239,3.2,330,99,72188,Computer Science,AI machine learning algorithms software,UK
-S0240,2.58,322,84,40342,Cybersecurity,network security cryptography privacy,Germany
-S0241,2.56,313,98,25028,Engineering,robotics automation systems design,USA
-S0242,3.39,314,109,58032,Cybersecurity,network security cryptography privacy,Australia
-S0243,3.17,326,92,41071,Computer Science,AI machine learning algorithms software,Australia
-S0244,3.25,293,108,26783,Engineering,robotics automation systems design,UK
-S0245,3.26,301,82,36236,Computer Science,AI machine learning algorithms software,Germany
-S0246,3.29,329,90,43848,Engineering,robotics automation systems design,UK
-S0247,3.08,339,101,64492,Business,finance management marketing economics,Australia
-S0248,3.68,331,101,24319,Computer Science,AI machine learning algorithms software,UK
-S0249,3.34,314,98,36514,Computer Science,AI machine learning algorithms software,Australia
-S0250,3.0,327,89,42925,Data Science,statistics analytics deep learning data mining,UK
-S0251,2.69,335,85,40288,Engineering,robotics automation systems design,Australia
-S0252,3.47,311,88,63916,Engineering,robotics automation systems design,Australia
-S0253,3.47,317,112,43712,Computer Science,AI machine learning algorithms software,USA
-S0254,2.96,303,101,70210,Business,finance management marketing economics,Germany
-S0255,2.84,298,89,25057,Data Science,statistics analytics deep learning data mining,UK
-S0256,3.26,324,113,22473,Computer Science,AI machine learning algorithms software,UK
-S0257,2.7,314,89,30633,Cybersecurity,network security cryptography privacy,Canada
-S0258,3.71,300,108,22863,Cybersecurity,network security cryptography privacy,Germany
-S0259,3.51,305,108,60015,Business,finance management marketing economics,UK
-S0260,2.85,305,99,72993,Engineering,robotics automation systems design,Germany
-S0261,3.05,326,108,50256,Data Science,statistics analytics deep learning data mining,UK
-S0262,3.25,316,90,73535,Engineering,robotics automation systems design,Canada
-S0263,2.71,306,83,62020,Cybersecurity,network security cryptography privacy,Germany
-S0264,3.33,296,113,75782,Business,finance management marketing economics,USA
-S0265,2.63,300,97,49446,Business,finance management marketing economics,Australia
-S0266,3.75,295,94,73523,Data Science,statistics analytics deep learning data mining,Germany
-S0267,3.9,316,83,45982,Business,finance management marketing economics,Australia
-S0268,2.85,295,103,34715,Business,finance management marketing economics,USA
-S0269,3.9,335,101,71863,Business,finance management marketing economics,Canada
-S0270,2.56,320,88,69731,Data Science,statistics analytics deep learning data mining,Germany
-S0271,3.42,295,81,36772,Engineering,robotics automation systems design,Canada
-S0272,3.32,336,118,54588,Data Science,statistics analytics deep learning data mining,Germany
-S0273,3.66,305,99,27985,Computer Science,AI machine learning algorithms software,USA
-S0274,3.13,340,119,49957,Data Science,statistics analytics deep learning data mining,USA
-S0275,3.76,321,118,55130,Computer Science,AI machine learning algorithms software,USA
-S0276,3.36,335,89,39088,Cybersecurity,network security cryptography privacy,Germany
-S0277,3.42,305,116,47300,Computer Science,AI machine learning algorithms software,Canada
-S0278,3.29,313,84,54475,Computer Science,AI machine learning algorithms software,Australia
-S0279,3.68,322,115,21332,Cybersecurity,network security cryptography privacy,Germany
-S0280,2.57,314,103,36623,Engineering,robotics automation systems design,USA
-S0281,3.68,312,95,68034,Business,finance management marketing economics,USA
-S0282,3.6,311,88,22905,Cybersecurity,network security cryptography privacy,UK
-S0283,3.01,331,91,74420,Cybersecurity,network security cryptography privacy,Germany
-S0284,3.45,298,84,66926,Engineering,robotics automation systems design,Germany
-S0285,2.94,292,92,78051,Computer Science,AI machine learning algorithms software,USA
-S0286,3.9,322,105,73438,Business,finance management marketing economics,Australia
-S0287,2.88,338,92,38750,Engineering,robotics automation systems design,UK
-S0288,3.8,311,97,28157,Computer Science,AI machine learning algorithms software,UK
-S0289,3.83,337,108,78630,Engineering,robotics automation systems design,Germany
-S0290,3.96,321,111,44074,Business,finance management marketing economics,Australia
-S0291,3.7,336,107,25172,Business,finance management marketing economics,Germany
-S0292,3.99,301,114,39252,Cybersecurity,network security cryptography privacy,UK
-S0293,2.62,332,98,40086,Computer Science,AI machine learning algorithms software,Germany
-S0294,3.58,300,108,43038,Cybersecurity,network security cryptography privacy,Germany
-S0295,3.59,312,119,48504,Computer Science,AI machine learning algorithms software,UK
-S0296,2.61,330,105,43809,Computer Science,AI machine learning algorithms software,Australia
-S0297,3.93,299,118,64439,Data Science,statistics analytics deep learning data mining,Germany
-S0298,2.69,305,103,43733,Computer Science,AI machine learning algorithms software,Germany
-S0299,2.55,299,108,44311,Cybersecurity,network security cryptography privacy,UK
-S0300,3.64,326,88,54698,Engineering,robotics automation systems design,UK
+S0001,2.54,307,95,34628,Computer Science,Computer Science,Canada
+S0002,3.52,324,85,58698,Computer Science,Computer Science,Germany
+S0003,2.54,303,94,53118,Computer Science,Computer Science,Australia
+S0004,3.34,335,114,47493,Computer Science,Computer Science,Canada
+S0005,3.38,290,90,65753,Business,Business,Germany
+S0006,2.92,303,101,26698,Cybersecurity,Cybersecurity,USA
+S0007,2.65,312,118,37335,Business,Business,USA
+S0008,3.3,314,85,56178,Business,Business,UK
+S0009,3.37,335,84,23003,Cybersecurity,Cybersecurity,Canada
+S0010,3.98,304,86,44911,Cybersecurity,Cybersecurity,UK
+S0011,3.45,313,90,44260,Business,Business,UK
+S0012,3.51,334,84,59920,Data Science,Data Science,Canada
+S0013,2.75,314,97,61943,Data Science,Data Science,Australia
+S0014,3.53,339,83,35010,Data Science,Data Science,USA
+S0015,3.1,294,93,79843,Cybersecurity,Cybersecurity,Australia
+S0016,2.82,321,105,77978,Cybersecurity,Cybersecurity,Germany
+S0017,2.9,305,115,55322,Data Science,Data Science,UK
+S0018,3.85,315,103,34373,Business,Business,Canada
+S0019,2.64,293,87,30016,Business,Business,Canada
+S0020,3.39,314,104,59052,Business,Business,Germany
+S0021,3.96,290,87,64676,Cybersecurity,Cybersecurity,Australia
+S0022,3.65,311,87,39234,Cybersecurity,Cybersecurity,Germany
+S0023,3.18,336,96,52806,Data Science,Data Science,Canada
+S0024,3.81,309,120,53270,Computer Science,Computer Science,Australia
+S0025,2.73,338,90,55348,Data Science,Data Science,Australia
+S0026,3.4,321,81,27331,Computer Science,Computer Science,UK
+S0027,2.86,305,116,25161,Cybersecurity,Cybersecurity,USA
+S0028,3.72,338,114,70189,Business,Business,Canada
+S0029,3.49,325,90,37370,Data Science,Data Science,Australia
+S0030,3.95,324,92,66723,Business,Business,UK
+S0031,3.99,331,103,48711,Business,Business,Australia
+S0032,2.68,304,84,42156,Business,Business,USA
+S0033,3.38,290,84,66389,Data Science,Data Science,USA
+S0034,2.6,292,101,24643,Data Science,Data Science,Australia
+S0035,2.92,321,93,55339,Data Science,Data Science,Canada
+S0036,2.86,320,106,32478,Business,Business,USA
+S0037,3.49,312,107,46941,Computer Science,Computer Science,Germany
+S0038,3.51,331,86,23972,Computer Science,Computer Science,Germany
+S0039,3.7,296,95,32556,Cybersecurity,Cybersecurity,Canada
+S0040,2.71,301,97,50318,Business,Business,Canada
+S0041,3.16,325,86,23315,Computer Science,Computer Science,Australia
+S0042,3.95,338,95,30899,Computer Science,Computer Science,Germany
+S0043,3.22,315,83,30789,Business,Business,Germany
+S0044,3.98,306,109,38694,Computer Science,Computer Science,Germany
+S0045,2.73,308,93,23832,Business,Business,Australia
+S0046,3.62,293,83,58284,Computer Science,Computer Science,Germany
+S0047,2.59,322,85,75793,Data Science,Data Science,Canada
+S0048,3.39,333,95,46461,Computer Science,Computer Science,USA
+S0049,3.37,292,119,25372,Data Science,Data Science,Germany
+S0050,3.9,303,100,35642,Cybersecurity,Cybersecurity,UK
+S0051,2.7,331,99,49964,Business,Business,UK
+S0052,2.51,329,116,26552,Computer Science,Computer Science,USA
+S0053,3.26,298,102,77728,Data Science,Data Science,USA
+S0054,3.05,300,108,74640,Data Science,Data Science,Australia
+S0055,3.42,331,113,20512,Cybersecurity,Cybersecurity,Australia
+S0056,3.9,296,88,37332,Cybersecurity,Cybersecurity,USA
+S0057,3.61,299,97,38465,Computer Science,Computer Science,Australia
+S0058,3.58,303,120,75896,Data Science,Data Science,UK
+S0059,2.88,293,85,61568,Business,Business,Germany
+S0060,2.57,311,88,61753,Cybersecurity,Cybersecurity,UK
+S0061,3.61,325,107,56759,Data Science,Data Science,USA
+S0062,2.61,334,89,55755,Computer Science,Computer Science,USA
+S0063,3.37,299,107,28352,Cybersecurity,Cybersecurity,USA
+S0064,3.05,340,82,78911,Cybersecurity,Cybersecurity,UK
+S0065,3.52,332,86,43178,Data Science,Data Science,Australia
+S0066,3.96,337,89,35514,Business,Business,Canada
+S0067,3.82,291,91,68271,Data Science,Data Science,UK
+S0068,3.7,337,95,37485,Business,Business,Canada
+S0069,3.07,292,110,34577,Computer Science,Computer Science,Canada
+S0070,3.02,340,94,34609,Business,Business,USA
+S0071,3.1,307,84,70680,Data Science,Data Science,UK
+S0072,3.46,315,114,41702,Cybersecurity,Cybersecurity,USA
+S0073,3.82,306,91,58049,Computer Science,Computer Science,UK
+S0074,2.66,317,102,67745,Computer Science,Computer Science,UK
+S0075,3.41,322,87,45244,Business,Business,Australia
+S0076,2.88,335,107,20110,Data Science,Data Science,Australia
+S0077,3.05,294,101,60839,Data Science,Data Science,UK
+S0078,3.58,309,112,40269,Computer Science,Computer Science,Germany
+S0079,3.1,308,115,28341,Cybersecurity,Cybersecurity,Canada
+S0080,3.5,314,91,60338,Business,Business,Australia
+S0081,3.11,290,99,38803,Cybersecurity,Cybersecurity,Canada
+S0082,3.68,328,100,50473,Business,Business,Germany
+S0083,3.51,322,110,72018,Business,Business,Canada
+S0084,2.93,332,120,60583,Computer Science,Computer Science,UK
+S0085,3.73,338,95,64092,Computer Science,Computer Science,UK
+S0086,3.71,299,81,23028,Data Science,Data Science,Canada
+S0087,3.42,339,84,49846,Business,Business,Germany
+S0088,3.58,314,111,46191,Data Science,Data Science,Canada
+S0089,3.48,290,86,71014,Data Science,Data Science,Germany
+S0090,2.76,334,113,50444,Data Science,Data Science,USA
+S0091,3.88,297,109,28738,Data Science,Data Science,Germany
+S0092,3.93,318,119,73412,Cybersecurity,Cybersecurity,Australia
+S0093,3.75,325,108,78799,Business,Business,Canada
+S0094,3.18,338,95,75041,Business,Business,UK
+S0095,3.44,307,108,25077,Business,Business,UK
+S0096,2.91,310,114,25280,Data Science,Data Science,Canada
+S0097,2.85,334,89,66295,Data Science,Data Science,Canada
+S0098,3.12,311,114,50534,Computer Science,Computer Science,Germany
+S0099,2.81,316,104,79299,Computer Science,Computer Science,Australia
+S0100,3.79,338,116,44928,Computer Science,Computer Science,Germany
+S0101,3.91,309,104,75931,Computer Science,Computer Science,Germany
+S0102,3.23,307,107,51827,Data Science,Data Science,USA
+S0103,3.0,333,105,67459,Business,Business,Canada
+S0104,3.88,329,114,21767,Business,Business,Germany
+S0105,2.63,317,88,76809,Computer Science,Computer Science,Germany
+S0106,2.58,314,100,33871,Data Science,Data Science,Germany
+S0107,3.01,314,97,69283,Cybersecurity,Cybersecurity,Germany
+S0108,3.75,320,81,69088,Cybersecurity,Cybersecurity,Australia
+S0109,4.0,312,94,62607,Computer Science,Computer Science,USA
+S0110,3.63,305,92,74999,Computer Science,Computer Science,USA
+S0111,2.86,320,87,56960,Data Science,Data Science,Canada
+S0112,3.55,339,103,30996,Business,Business,Australia
+S0113,3.67,300,99,27084,Computer Science,Computer Science,Australia
+S0114,3.89,326,104,45995,Computer Science,Computer Science,Canada
+S0115,3.39,330,95,26678,Computer Science,Computer Science,UK
+S0116,3.69,326,82,42754,Computer Science,Computer Science,Australia
+S0117,3.49,294,112,62437,Business,Business,UK
+S0118,3.77,321,86,48411,Computer Science,Computer Science,UK
+S0119,3.56,317,91,68090,Business,Business,Australia
+S0120,3.42,324,110,50465,Cybersecurity,Cybersecurity,Germany
+S0121,2.98,305,85,38279,Cybersecurity,Cybersecurity,Germany
+S0122,3.63,326,119,63790,Data Science,Data Science,Germany
+S0123,2.54,310,91,51952,Cybersecurity,Cybersecurity,Canada
+S0124,3.7,311,97,77692,Cybersecurity,Cybersecurity,Australia
+S0125,3.33,323,92,25610,Cybersecurity,Cybersecurity,Canada
+S0126,3.23,338,95,65259,Business,Business,Germany
+S0127,3.17,291,85,39283,Business,Business,Canada
+S0128,3.54,309,117,44184,Business,Business,Germany
+S0129,3.14,337,115,41678,Cybersecurity,Cybersecurity,UK
+S0130,2.91,306,94,27907,Business,Business,Canada
+S0131,2.68,324,91,32552,Cybersecurity,Cybersecurity,Canada
+S0132,2.91,327,113,59111,Business,Business,UK
+S0133,3.75,308,94,43650,Computer Science,Computer Science,Canada
+S0134,2.52,324,88,37977,Cybersecurity,Cybersecurity,USA
+S0135,3.33,334,88,61803,Computer Science,Computer Science,Germany
+S0136,3.81,326,98,50762,Computer Science,Computer Science,Germany
+S0137,3.01,293,96,76473,Business,Business,Germany
+S0138,3.73,315,111,24855,Computer Science,Computer Science,Australia
+S0139,2.73,326,99,25582,Computer Science,Computer Science,Canada
+S0140,3.34,316,118,59067,Computer Science,Computer Science,Australia
+S0141,3.66,314,108,79539,Data Science,Data Science,Germany
+S0142,3.79,317,99,57265,Cybersecurity,Cybersecurity,Australia
+S0143,3.41,337,86,69986,Computer Science,Computer Science,Canada
+S0144,2.9,295,90,35719,Data Science,Data Science,Canada
+S0145,2.73,316,108,65178,Computer Science,Computer Science,Australia
+S0146,2.94,304,98,66331,Business,Business,UK
+S0147,2.61,304,96,71631,Business,Business,Australia
+S0148,3.14,324,94,62443,Data Science,Data Science,Canada
+S0149,3.74,294,83,30873,Cybersecurity,Cybersecurity,UK
+S0150,3.16,319,99,65857,Cybersecurity,Cybersecurity,Germany
+S0151,3.25,321,108,25271,Cybersecurity,Cybersecurity,Australia
+S0152,3.83,337,100,59564,Computer Science,Computer Science,UK
+S0153,2.64,333,116,58477,Computer Science,Computer Science,USA
+S0154,3.36,338,91,50834,Cybersecurity,Cybersecurity,Australia
+S0155,3.87,301,117,48566,Business,Business,Germany
+S0156,3.21,316,101,41040,Computer Science,Computer Science,USA
+S0157,2.99,334,111,38888,Data Science,Data Science,Germany
+S0158,3.18,310,96,41186,Computer Science,Computer Science,USA
+S0159,3.8,290,114,50276,Business,Business,Germany
+S0160,2.78,313,119,69574,Computer Science,Computer Science,Germany
+S0161,3.64,303,97,55993,Business,Business,Canada
+S0162,3.16,334,111,27957,Cybersecurity,Cybersecurity,USA
+S0163,3.56,309,115,20896,Data Science,Data Science,Australia
+S0164,2.64,297,109,27698,Business,Business,Canada
+S0165,3.9,308,112,66229,Business,Business,UK
+S0166,3.75,320,95,49935,Business,Business,Australia
+S0167,3.08,328,112,68909,Data Science,Data Science,Canada
+S0168,2.91,340,106,42274,Computer Science,Computer Science,Australia
+S0169,3.73,308,99,74884,Cybersecurity,Cybersecurity,Australia
+S0170,3.8,318,114,51741,Business,Business,UK
+S0171,3.33,324,104,49841,Cybersecurity,Cybersecurity,UK
+S0172,3.97,305,116,45098,Data Science,Data Science,Canada
+S0173,2.57,337,110,66217,Business,Business,Germany
+S0174,3.98,340,89,52461,Business,Business,USA
+S0175,3.25,327,101,76996,Data Science,Data Science,USA
+S0176,2.65,319,80,67346,Business,Business,Canada
+S0177,3.81,299,84,50768,Business,Business,UK
+S0178,3.43,315,85,75821,Cybersecurity,Cybersecurity,UK
+S0179,3.93,330,111,77172,Business,Business,Australia
+S0180,3.43,305,120,64852,Computer Science,Computer Science,UK
+S0181,3.62,317,86,69831,Data Science,Data Science,USA
+S0182,2.75,309,81,23014,Business,Business,UK
+S0183,2.94,313,107,29540,Computer Science,Computer Science,Canada
+S0184,3.35,340,91,31140,Business,Business,Canada
+S0185,3.41,314,119,64769,Computer Science,Computer Science,Canada
+S0186,3.87,299,94,50221,Business,Business,UK
+S0187,2.88,290,109,79061,Business,Business,UK
+S0188,2.61,312,117,39605,Data Science,Data Science,Germany
+S0189,3.19,309,92,45211,Cybersecurity,Cybersecurity,Germany
+S0190,2.86,326,102,57670,Computer Science,Computer Science,UK
+S0191,2.53,332,105,37988,Cybersecurity,Cybersecurity,USA
+S0192,3.87,337,111,74580,Computer Science,Computer Science,UK
+S0193,3.41,312,94,61721,Data Science,Data Science,Canada
+S0194,3.52,336,88,61172,Cybersecurity,Cybersecurity,USA
+S0195,2.96,318,82,57982,Computer Science,Computer Science,UK
+S0196,2.64,308,100,68986,Data Science,Data Science,Germany
+S0197,2.8,340,114,77439,Data Science,Data Science,UK
+S0198,3.75,306,110,72854,Cybersecurity,Cybersecurity,UK
+S0199,3.71,319,84,29224,Cybersecurity,Cybersecurity,Canada
+S0200,3.95,325,103,25918,Business,Business,Germany
+S0201,2.9,297,109,44155,Computer Science,Computer Science,UK
+S0202,3.73,313,86,64226,Business,Business,Canada
+S0203,2.54,325,100,79982,Business,Business,Australia
+S0204,3.47,330,109,79597,Data Science,Data Science,UK
+S0205,2.68,292,82,39946,Business,Business,Germany
+S0206,2.65,324,88,45470,Computer Science,Computer Science,Germany
+S0207,3.51,337,114,47467,Cybersecurity,Cybersecurity,Australia
+S0208,3.83,331,86,74636,Data Science,Data Science,Germany
+S0209,3.91,307,82,65238,Business,Business,UK
+S0210,3.17,305,103,26511,Data Science,Data Science,UK
+S0211,2.59,307,92,28005,Cybersecurity,Cybersecurity,Germany
+S0212,3.49,331,120,59134,Computer Science,Computer Science,USA
+S0213,3.68,305,88,71575,Computer Science,Computer Science,Australia
+S0214,2.6,338,115,33576,Data Science,Data Science,Australia
+S0215,3.72,304,101,70749,Data Science,Data Science,Canada
+S0216,2.92,299,88,55403,Computer Science,Computer Science,UK
+S0217,2.66,291,88,20973,Data Science,Data Science,UK
+S0218,3.38,291,91,37391,Data Science,Data Science,USA
+S0219,3.61,323,87,68867,Data Science,Data Science,USA
+S0220,3.17,313,112,58906,Business,Business,USA
+S0221,3.26,329,82,67660,Business,Business,Australia
+S0222,3.19,291,83,51390,Cybersecurity,Cybersecurity,Germany
+S0223,3.53,321,108,24816,Business,Business,USA
+S0224,3.41,294,88,38023,Cybersecurity,Cybersecurity,Australia
+S0225,3.07,328,113,39326,Cybersecurity,Cybersecurity,Germany
+S0226,2.65,334,87,75888,Business,Business,Australia
+S0227,3.15,304,106,42212,Data Science,Data Science,Germany
+S0228,3.12,296,100,47968,Business,Business,UK
+S0229,3.06,299,110,24399,Cybersecurity,Cybersecurity,USA
+S0230,2.64,296,103,73200,Computer Science,Computer Science,Canada
+S0231,3.38,325,115,41603,Computer Science,Computer Science,USA
+S0232,3.03,332,107,76891,Business,Business,USA
+S0233,3.4,312,86,57874,Cybersecurity,Cybersecurity,Australia
+S0234,2.73,320,94,75527,Data Science,Data Science,USA
+S0235,3.77,313,87,69978,Cybersecurity,Cybersecurity,UK
+S0236,3.71,325,119,60211,Data Science,Data Science,Australia
+S0237,3.41,332,97,21897,Computer Science,Computer Science,Canada
+S0238,3.55,309,101,43004,Cybersecurity,Cybersecurity,USA
+S0239,3.8,326,105,24560,Data Science,Data Science,Canada
+S0240,2.64,323,93,44654,Computer Science,Computer Science,Germany
+S0241,3.01,313,99,67290,Business,Business,UK
+S0242,3.83,299,90,69442,Computer Science,Computer Science,Australia
+S0243,3.51,307,108,63380,Computer Science,Computer Science,Germany
+S0244,3.41,316,97,34127,Business,Business,Australia
+S0245,3.02,297,98,64447,Computer Science,Computer Science,Australia
+S0246,3.29,309,82,34451,Business,Business,Germany
+S0247,2.51,309,93,70289,Computer Science,Computer Science,Canada
+S0248,2.93,297,80,52596,Cybersecurity,Cybersecurity,Germany
+S0249,2.69,324,94,52785,Data Science,Data Science,Australia
+S0250,2.61,337,82,48588,Cybersecurity,Cybersecurity,USA
+S0251,3.88,310,116,48133,Business,Business,Australia
+S0252,3.56,316,98,27548,Business,Business,Germany
+S0253,3.95,300,119,50152,Computer Science,Computer Science,UK
+S0254,3.16,296,95,48552,Computer Science,Computer Science,Australia
+S0255,3.29,315,99,68877,Business,Business,UK
+S0256,3.0,300,84,53455,Data Science,Data Science,USA
+S0257,3.86,312,102,67669,Data Science,Data Science,Canada
+S0258,2.65,306,92,31370,Data Science,Data Science,Australia
+S0259,3.64,331,84,31609,Data Science,Data Science,Germany
+S0260,3.63,338,117,49419,Business,Business,Australia
+S0261,3.8,330,100,29893,Cybersecurity,Cybersecurity,Germany
+S0262,3.2,330,99,72188,Computer Science,Computer Science,UK
+S0263,3.03,294,99,50260,Computer Science,Computer Science,Germany
+S0264,2.59,308,84,62248,Computer Science,Computer Science,USA
+S0265,3.19,325,82,49473,Business,Business,Australia
+S0266,2.98,320,112,29886,Data Science,Data Science,USA
+S0267,2.66,311,85,53066,Business,Business,Canada
+S0268,2.87,318,108,54345,Computer Science,Computer Science,Australia
+S0269,3.05,308,104,46789,Data Science,Data Science,UK
+S0270,3.68,331,101,24319,Computer Science,Computer Science,UK
+S0271,3.34,314,98,36514,Computer Science,Computer Science,Australia
+S0272,3.0,327,89,42925,Data Science,Data Science,UK
+S0273,2.69,335,85,40288,Business,Business,Australia
+S0274,3.47,311,88,63916,Business,Business,Australia
+S0275,3.47,317,112,43712,Computer Science,Computer Science,USA
+S0276,2.96,303,101,70210,Cybersecurity,Cybersecurity,Germany
+S0277,2.84,298,89,25057,Data Science,Data Science,UK
+S0278,3.26,324,113,22473,Computer Science,Computer Science,UK
+S0279,3.4,299,90,31851,Data Science,Data Science,Australia
+S0280,3.58,292,106,43874,Data Science,Data Science,Canada
+S0281,3.42,338,108,35335,Business,Business,Australia
+S0282,2.96,340,110,79242,Data Science,Data Science,Canada
+S0283,3.52,326,108,50256,Cybersecurity,Cybersecurity,UK
+S0284,3.25,316,90,73535,Business,Business,Canada
+S0285,3.81,293,110,77286,Data Science,Data Science,UK
+S0286,3.57,323,87,38681,Computer Science,Computer Science,USA
+S0287,2.91,322,89,74463,Data Science,Data Science,Germany
+S0288,3.92,304,108,77975,Computer Science,Computer Science,UK
+S0289,3.12,315,112,44507,Computer Science,Computer Science,Canada
+S0290,3.99,313,94,21847,Business,Business,UK
+S0291,3.76,331,101,71863,Computer Science,Computer Science,Canada
+S0292,2.56,320,88,69731,Data Science,Data Science,Germany
+S0293,3.42,295,81,36772,Business,Business,Canada
+S0294,3.32,336,118,54588,Data Science,Data Science,Germany
+S0295,3.66,305,99,27985,Computer Science,Computer Science,USA
+S0296,3.13,340,119,49957,Data Science,Data Science,USA
+S0297,3.76,321,118,55130,Computer Science,Computer Science,USA
+S0298,3.58,308,107,20102,Data Science,Data Science,Australia
+S0299,2.86,316,91,63540,Cybersecurity,Cybersecurity,USA
+S0300,2.6,323,114,53248,Cybersecurity,Cybersecurity,Australia
