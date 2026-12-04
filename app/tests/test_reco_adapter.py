@@ -82,3 +82,20 @@ def test_programs_fallback_normalises_country():
 def test_eval_metrics_loaded():
     res = integ.load_reco_eval()
     assert res.data is not None
+
+
+def test_real_table_waits_for_retrained_recommender(tmp_path, monkeypatch):
+    import pandas as pd
+
+    real = tmp_path / "programs.csv"
+    pd.DataFrame([{"program_id": "US-X", "university": "Real U", "program": "MS CS", "country": "USA",
+                   "field": "Computer Science", "tuition_usd": 1, "living_cost_usd": 1}]).to_csv(real, index=False)
+    monkeypatch.setattr(integ, "PROGRAMS_CSV", real)
+    res = integ.load_programs()                       # recommender still on MOCK ids -> its programs
+    assert "US-X" not in set(res.data["program_id"]) and res.problems
+    reco = tmp_path / "reco.csv"
+    pd.read_csv(real).to_csv(reco, index=False)       # recommender rebuilt on the real table
+    monkeypatch.setattr(integ, "RECO_PROGRAMS_CSV", reco)
+    res = integ.load_programs()
+    assert set(res.data["program_id"]) == {"US-X"} and not res.problems
+    assert res.data["country"].iloc[0] == "US"

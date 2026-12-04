@@ -64,6 +64,18 @@ def _normalise_programs(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def load_programs() -> Loaded:
+    """Person 1's real table (data/programs.csv) once the recommender has been rebuilt on it;
+    until then, the recommender's own sample programs, so the shortlist and lookups agree."""
+    real = PROGRAMS_CSV.exists()
+    reco = RECO_PROGRAMS_CSV.exists()
+    if real and reco:
+        real_ids = set(pd.read_csv(PROGRAMS_CSV, dtype={"program_id": str}, usecols=["program_id"])["program_id"])
+        reco_ids = set(pd.read_csv(RECO_PROGRAMS_CSV, dtype={"program_id": str}, usecols=["program_id"])["program_id"])
+        if not real_ids & reco_ids:
+            df = _normalise_programs(pd.read_csv(RECO_PROGRAMS_CSV, dtype={"program_id": str}))
+            note = ("The real program table (data/programs.csv) is ready, but the recommender hasn't been "
+                    "retrained on it yet, so its sample programs are shown for now.")
+            return Loaded(df, str(RECO_PROGRAMS_CSV), [note])
     for path in (PROGRAMS_CSV, RECO_PROGRAMS_CSV):
         if path.exists():
             df = _normalise_programs(pd.read_csv(path, dtype={"program_id": str}))
