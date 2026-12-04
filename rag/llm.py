@@ -47,23 +47,45 @@ def with_retry(fn, *, attempts: int = 5, base: float = 4.0):
             transient = _is_rate_limit(e) or "503" in str(e) or "unavailable" in str(e).lower()
             if not transient or i == attempts - 1:
                 raise
-            time.sleep(base * (2**i))
+            wait = base * (2**i)
+            print(f"    [llm] rate limited, retrying in {wait:.0f}s ({i + 1}/{attempts - 1})", flush=True)
+            time.sleep(wait)
+
+
+_thinking_ok = [True]  # flips off if the model rejects a thinking setting
 
 
 def generate(prompt: str, *, system: str | None = None, temperature: float = 0.0,
              json_mode: bool = False, max_tokens: int = 1024) -> str:
+    """Newer Gemini models "think" before answering, and thinking tokens count against
+    max_output_tokens. Keep thinking low and leave headroom so the visible answer
+    (or JSON) is never cut off."""
     from google.genai import types
 
-    cfg = types.GenerateContentConfig(
-        system_instruction=system,
-        temperature=temperature,
-        max_output_tokens=max_tokens,
-        response_mime_type="application/json" if json_mode else None,
-    )
+    def make_cfg(with_thinking: bool):
+        kw = dict(
+            system_instruction=system,
+            temperature=temperature,
+            max_output_tokens=max(max_tokens, 1024) * 4,
+            response_mime_type="application/json" if json_mode else None,
+        )
+        if with_thinking:
+            kw["thinking_config"] = types.ThinkingConfig(thinking_level="low")
+        return types.GenerateContentConfig(**kw)
 
     def call():
         _pace()
-        resp = client().models.generate_content(model=config.LLM_MODEL, contents=prompt, config=cfg)
+        try:
+            resp = client().models.generate_content(
+                model=config.LLM_MODEL, contents=prompt, config=make_cfg(_thinking_ok[0]))
+        except Exception as e:  # noqa: BLE001
+            msg = str(e).lower()
+            if _thinking_ok[0] and "thinking" in msg and ("400" in msg or "invalid" in msg):
+                _thinking_ok[0] = False
+                resp = client().models.generate_content(
+                    model=config.LLM_MODEL, contents=prompt, config=make_cfg(False))
+            else:
+                raise
         return resp.text or ""
 
     return with_retry(call)

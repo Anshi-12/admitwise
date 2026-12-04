@@ -22,6 +22,10 @@ def main() -> int:
             continue
         country, _, q = line.partition("|") if "|" in line else ("", "", line)
         country = country.strip() or None
+        cached = a.cache.get(a.cache.key("ask", q.strip(), country, None))
+        if cached and not cached.get("abstained"):
+            print(f"- {q.strip()}  ->  already cached, skipping")
+            continue
         ans = a.ask(q.strip(), country=country)
         print(f"- {q.strip()}  ->  {'ABSTAIN' if ans.abstained else f'{len(ans.citations)} citations'}")
     print(f"Cache saved to {config.ANSWER_CACHE_FILE}")
