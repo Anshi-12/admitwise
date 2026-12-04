@@ -43,3 +43,38 @@ def test_relaxation_suggestions_when_nothing_fits():
 def test_unknown_field_is_not_a_hard_constraint():
     r = KnowledgeFilter(PROGRAMS).apply({**PROFILE, "field": "Public Health"})
     assert "field" not in r.exclusion_counts
+def test_toefl_requirement_is_enforced():
+    programs = pd.DataFrame([
+        {
+            "program_id": "S",
+            "country": "US",
+            "field": "Computer Science",
+            "min_gpa": None,
+            "tuition_usd": 10000,
+            "living_cost_usd": 10000,
+            "toefl_min": 90,
+        }
+    ])
+
+    model = KnowledgeFilter(programs)
+
+    low_score_profile = {
+        "field": "Computer Science",
+        "countries": ["US"],
+        "budget_usd": 50000,
+        "english_test": {"test": "TOEFL", "score": 85},
+    }
+
+    low_score_result = model.apply(low_score_profile)
+
+    assert low_score_result.candidate_ids == []
+    assert "english" in low_score_result.exclusion_counts
+
+    high_score_profile = {
+        **low_score_profile,
+        "english_test": {"test": "TOEFL", "score": 95},
+    }
+
+    high_score_result = model.apply(high_score_profile)
+
+    assert high_score_result.candidate_ids == ["S"]
