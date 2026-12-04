@@ -65,7 +65,7 @@ class HybridRecommender:
 
             if profile.get("gpa") is not None:
                 candidates = candidates[
-                    candidates["min_gpa"] <= profile["gpa"]
+                    pd.to_numeric(candidates["min_gpa"], errors="coerce").fillna(3.0) <= profile["gpa"]
                 ]
 
         content_scores = self.content.score_all(profile)

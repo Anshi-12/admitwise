@@ -45,7 +45,7 @@ for metric in metrics:
 
     fig.text(
         0.5, 0.01,
-        "Preliminary evaluation using synthetic data",
+        "Real university programs with synthetic admission outcomes",
         ha="center"
     )
 
