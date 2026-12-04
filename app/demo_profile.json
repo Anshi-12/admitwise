@@ -9,12 +9,13 @@
   },
   "gre": 320,
   "gmat": null,
-  "budget_usd": 70000,
+  "budget_usd": 90000,
   "countries": [
     "US",
     "Canada",
     "UK",
-    "Germany"
+    "Germany",
+    "Australia"
   ],
   "interests": "AI security, machine learning, healthcare analytics",
   "weights": {
