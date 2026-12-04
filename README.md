@@ -11,3 +11,18 @@ AI-powered university recommender for international students: hybrid recommendat
 
 ## Workflow
 Work on your own branch, then open a pull request into `main`. Never push directly to `main`.
+
+## Run everything
+
+```bash
+python -m venv .venv && .venv\Scripts\activate          # Windows (macOS/Linux: source .venv/bin/activate)
+pip install -r app/requirements.txt -r forecasting/requirements.txt -r recommender/requirements.txt
+copy rag\.env.example rag\.env                           # add your GEMINI_API_KEY
+
+python -m forecasting.run        # World Bank data -> inflation, exchange-rate and program cost forecasts
+python -m rag.ingest             # official visa pages -> chunks
+python -m rag.index              # BM25 + embedding index
+streamlit run app/main.py
+```
+
+Tests (offline): `python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests`

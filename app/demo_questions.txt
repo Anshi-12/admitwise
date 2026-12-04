@@ -1,0 +1,8 @@
+# Questions for the demo (warm with: python -m rag.warm_cache)
+# Format: Country|Question   (leave the country empty to search all countries)
+Canada|Can I work in Canada after finishing my master's?
+US|What is the STEM OPT extension and who is eligible?
+UK|How long can I stay in the UK on a Graduate visa?
+Germany|How long can I stay in Germany to look for a job after graduating?
+Australia|What is the Temporary Graduate visa subclass 485?
+|What is the best neighborhood to rent an apartment in Munich?

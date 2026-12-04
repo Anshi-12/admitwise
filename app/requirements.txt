@@ -1,0 +1,14 @@
+# Person 3: RAG assistant + app.  pip install -r app/requirements.txt
+streamlit>=1.40
+plotly>=5.20
+pandas>=2.0
+numpy>=1.26
+google-genai>=1.0
+rank-bm25>=0.2.2
+trafilatura>=1.8
+beautifulsoup4>=4.12
+requests>=2.31
+pyyaml>=6.0
+python-dotenv>=1.0
+pytest>=8.0
+# Optional local reranker: pip install sentence-transformers  (then RAG_RERANKER=cross-encoder)

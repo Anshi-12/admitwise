@@ -1,0 +1,26 @@
+{
+  "field": "Data Science",
+  "degree": "Masters",
+  "gpa": 9.3,
+  "gpa_scale": 10.0,
+  "english_test": {
+    "type": "IELTS",
+    "score": 7.5
+  },
+  "gre": 320,
+  "gmat": null,
+  "budget_usd": 70000,
+  "countries": [
+    "US",
+    "Canada",
+    "UK",
+    "Germany"
+  ],
+  "interests": "AI security, machine learning, healthcare analytics",
+  "weights": {
+    "fit": 4,
+    "admit_chance": 3,
+    "cost": 2,
+    "post_study_work": 1
+  }
+}

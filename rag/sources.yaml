@@ -1,0 +1,85 @@
+# Official sources for the AdmitWise knowledge base.
+# Government / official portals only, so every answer can cite an authoritative page.
+# topic: post_study_work | student_visa
+# Run `python -m rag.ingest` to fetch them; failures are logged and skipped.
+
+- country: US
+  topic: post_study_work
+  title: "USCIS - Optional Practical Training (OPT) for F-1 Students"
+  url: https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students
+- country: US
+  topic: post_study_work
+  title: "USCIS - OPT Extension for STEM Students (STEM OPT)"
+  url: https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt
+- country: US
+  topic: post_study_work
+  title: "Study in the States - F-1 Optional Practical Training (OPT)"
+  url: https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt
+- country: US
+  topic: student_visa
+  title: "U.S. Department of State - Student Visa"
+  url: https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html
+
+- country: Canada
+  topic: post_study_work
+  title: "IRCC - About the post-graduation work permit"
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html
+- country: Canada
+  topic: post_study_work
+  title: "IRCC - PGWP: Who can apply"
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html
+- country: Canada
+  topic: post_study_work
+  title: "IRCC - PGWP: Study requirements"
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/study-requirements.html
+- country: Canada
+  topic: student_visa
+  title: "IRCC - Study permit"
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html
+
+- country: UK
+  topic: post_study_work
+  title: "GOV.UK - Graduate visa"
+  url: https://www.gov.uk/graduate-visa
+- country: UK
+  topic: post_study_work
+  title: "GOV.UK - Graduate visa: the course you studied"
+  url: https://www.gov.uk/graduate-visa/course-you-studied
+- country: UK
+  topic: post_study_work
+  title: "GOV.UK - Graduate visa: eligibility"
+  url: https://www.gov.uk/graduate-visa/eligibility
+- country: UK
+  topic: student_visa
+  title: "GOV.UK - Student visa"
+  url: https://www.gov.uk/student-visa
+
+- country: Germany
+  topic: post_study_work
+  title: "Make it in Germany - Prospects after graduation"
+  url: https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany/prospects-after
+- country: Germany
+  topic: post_study_work
+  title: "Make it in Germany - Staying in Germany after your studies"
+  url: https://www.make-it-in-germany.com/en/staying-in-germany-after-studies
+- country: Germany
+  topic: post_study_work
+  title: "BAMF - To Germany as a graduate"
+  url: https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Hochschulabsolvent/hochschulabsolvent-node.html
+- country: Germany
+  topic: student_visa
+  title: "Make it in Germany - Visa for studying"
+  url: https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany/visa
+
+- country: Australia
+  topic: post_study_work
+  title: "Home Affairs - Temporary Graduate visa (subclass 485)"
+  url: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485
+- country: Australia
+  topic: post_study_work
+  title: "Study Australia - Temporary Graduate (subclass 485) visa"
+  url: https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485
+- country: Australia
+  topic: student_visa
+  title: "Home Affairs - Student visa (subclass 500)"
+  url: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500
