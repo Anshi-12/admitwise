@@ -26,3 +26,5 @@ streamlit run app/main.py
 ```
 
 Tests (offline): `python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests`
+Youtube Link:https://www.youtube.com/watch?v=x0g8rxxd9jA
+
