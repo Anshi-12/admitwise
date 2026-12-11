@@ -32,6 +32,7 @@ st.markdown(
 | Match interests to program descriptions | Content-based filtering | Shanila |
 | Combine into reach / match / safety tiers | Hybrid ranking | Shanila |
 | Answer questions from official sources | RAG: hybrid retrieval (BM25 + embeddings), reranking, cited answers | Anshita |
+| Let AI assistants use all of the above | MCP server: recommend, forecast cost, ask visa question | Anshita |
 """
 )
 if st.button("Start with your profile", type="primary"):

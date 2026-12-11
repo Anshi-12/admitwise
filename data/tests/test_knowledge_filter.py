@@ -78,3 +78,12 @@ def test_toefl_requirement_is_enforced():
     high_score_result = model.apply(high_score_profile)
 
     assert high_score_result.candidate_ids == ["S"]
+
+
+def test_english_check_reads_app_profile_key():
+    programs = pd.DataFrame([{"program_id": "S", "country": "US", "field": "Computer Science", "min_gpa": None,
+                              "tuition_usd": 10000, "living_cost_usd": 10000, "ielts_min": 7}])
+    profile = {"field": "Computer Science", "countries": ["US"], "budget_usd": 50000,
+               "english_test": {"type": "IELTS", "score": 6.5}}
+    r = KnowledgeFilter(programs).apply(profile)
+    assert r.candidate_ids == [] and "english" in r.exclusion_counts

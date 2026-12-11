@@ -90,7 +90,8 @@ class KnowledgeFilter:
             elif cost > budget:
                 soft.append(f"about ${cost - budget:,.0f}/year over budget")
         eng = profile.get("english_test") or {}
-        test_name = str(eng.get("test") or "").strip().lower()
+        # the app's profile stores the test as "type"; older callers used "test"
+        test_name = str(eng.get("type") or eng.get("test") or "").strip().lower()
         score = eng.get("score")
 
         requirement_column = {

@@ -2,7 +2,7 @@
 
 **CMPE 256 | San José State University | Fall 2026**
 
-AdmitWise is an integrated decision-support platform for international students exploring graduate programs. It combines knowledge-based filtering, hybrid recommendation, time-series cost forecasting, and retrieval-augmented generation (RAG) to help students discover suitable programs, compare projected expenses, and find source-cited answers to study-abroad questions.
+AdmitWise is an integrated decision-support platform for international students exploring graduate programs. It combines knowledge-based filtering, hybrid recommendation, time-series cost forecasting, and retrieval-augmented generation (RAG), and exposes them to AI assistants through a Model Context Protocol (MCP) server, to help students discover suitable programs, compare projected expenses, and find source-cited answers to study-abroad questions.
 
 ## Final Demo Video
 
@@ -19,6 +19,7 @@ The demonstration covers the high-level architecture, student profile, knowledge
 - **Hybrid recommendations:** Combines collaborative filtering, MiniLM-based content similarity, and affordability scoring to produce explainable Reach, Match, and Safety recommendations.
 - **Cost forecasting:** Projects tuition and living expenses using historical World Bank inflation and exchange-rate data, with estimates in USD and INR and 80% forecast ranges.
 - **RAG assistant:** Combines BM25, dense retrieval, reciprocal rank fusion, reranking, and Gemini to answer questions with source citations and abstain when evidence is insufficient.
+- **MCP server:** Exposes AdmitWise as four tools (`list_programs`, `recommend_programs`, `forecast_cost`, `ask_visa_question`) that Claude Desktop or any MCP client can call, using the same code as the app.
 - **Evaluation dashboard:** Compares recommendation approaches, catalog coverage, diversity, popularity exposure, and available forecasting and RAG evaluation results.
 
 ## High-Level System Architecture
@@ -49,6 +50,10 @@ flowchart TD
     S --> UI[Streamlit application]
     D --> UI
     C --> UI
+    S --> M[MCP server]
+    D --> M
+    C --> M
+    M --> AI[AI assistants via MCP]
 ```
 
 ## Data Sources
@@ -123,6 +128,7 @@ Results are from the documented offline experiment, not production admission val
 | Data and recommendation | pandas, collaborative filtering, MiniLM sentence embeddings, hybrid scoring |
 | Forecasting | World Bank API, time-series backtesting, Holt and ARIMA models |
 | RAG | BM25, Gemini embeddings, reciprocal rank fusion, reranking, Gemini LLM |
+| Tool access | Model Context Protocol (MCP Python SDK, stdio) |
 | Testing | pytest |
 
 ## Repository Structure
@@ -134,10 +140,11 @@ admitwise/
 ├── forecasting/    # Economic forecasts and projected program costs
 ├── recommender/    # Collaborative, content-based and hybrid ranking
 ├── rag/            # Document ingestion, retrieval, answers and evaluation
+├── mcp_server/     # MCP server exposing AdmitWise as tools
 └── README.md       # Project overview and final demonstration
 ```
 
-Module documentation: [Data](data/README.md) · [Forecasting](forecasting/README.md) · [Recommender](recommender/README.md) · [RAG](rag/README.md) · [App](app/README.md) · [Integration contract](app/INTEGRATION.md)
+Module documentation: [Data](data/README.md) · [Forecasting](forecasting/README.md) · [Recommender](recommender/README.md) · [RAG](rag/README.md) · [App](app/README.md) · [MCP server](mcp_server/README.md) · [Integration contract](app/INTEGRATION.md)
 
 ## Installation and Execution
 
@@ -200,6 +207,15 @@ python -m streamlit run app/main.py
 
 Open <http://localhost:8501> in your browser.
 
+### 6. Optional: run the MCP server
+
+```bash
+pip install -r mcp_server/requirements.txt
+python -m mcp_server.demo_client
+```
+
+The demo client starts the server over stdio, lists its tools and calls them. To use AdmitWise from Claude Desktop, see the [MCP server documentation](mcp_server/README.md).
+
 ## Application Walkthrough
 
 | Page | Functionality |
@@ -218,7 +234,7 @@ To reproduce the demonstration, enable **Demo mode** and select **Load demo stud
 Run the offline test suites from the repository root:
 
 ```bash
-python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests
+python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests mcp_server/tests
 ```
 
 ## Limitations and Future Work
