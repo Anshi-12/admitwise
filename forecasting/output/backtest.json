@@ -1,0 +1,183 @@
+{
+  "base_year": 2026,
+  "enroll_year": 2027,
+  "interval": 0.8,
+  "series": {
+    "inflation_pct:US": {
+      "metric": "MAE",
+      "chosen": "mean",
+      "error": 1.943,
+      "naive_error": 2.1719,
+      "improvement_vs_naive_pct": 10.5,
+      "all": {
+        "naive": 2.1719,
+        "drift": 2.1973,
+        "mean": 1.943,
+        "holt": 2.5974,
+        "arima": 2.5571
+      },
+      "last_actual_year": 2024,
+      "n_years": 25
+    },
+    "inflation_pct:Canada": {
+      "metric": "MAE",
+      "chosen": "mean",
+      "error": 1.6071,
+      "naive_error": 2.0081,
+      "improvement_vs_naive_pct": 20.0,
+      "all": {
+        "naive": 2.0081,
+        "drift": 2.0497,
+        "mean": 1.6071,
+        "holt": 2.0448,
+        "arima": 2.1725
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "inflation_pct:UK": {
+      "metric": "MAE",
+      "chosen": "naive",
+      "error": 2.1572,
+      "naive_error": 2.1572,
+      "improvement_vs_naive_pct": 0.0,
+      "all": {
+        "naive": 2.1572,
+        "drift": 2.2303,
+        "mean": 2.39,
+        "holt": 2.3568,
+        "arima": 2.7323
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "inflation_pct:Germany": {
+      "metric": "MAE",
+      "chosen": "naive",
+      "error": 2.1215,
+      "naive_error": 2.1215,
+      "improvement_vs_naive_pct": 0.0,
+      "all": {
+        "naive": 2.1215,
+        "drift": 2.199,
+        "mean": 2.211,
+        "holt": 2.2981,
+        "arima": 2.5377
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "inflation_pct:Australia": {
+      "metric": "MAE",
+      "chosen": "mean",
+      "error": 1.5477,
+      "naive_error": 1.7052,
+      "improvement_vs_naive_pct": 9.2,
+      "all": {
+        "naive": 1.7052,
+        "drift": 1.7384,
+        "mean": 1.5477,
+        "holt": 1.9176,
+        "arima": 1.672
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "inflation_pct:India": {
+      "metric": "MAE",
+      "chosen": "mean",
+      "error": 1.2444,
+      "naive_error": 1.709,
+      "improvement_vs_naive_pct": 27.2,
+      "all": {
+        "naive": 1.709,
+        "drift": 1.7631,
+        "mean": 1.2444,
+        "holt": 1.7246,
+        "arima": 1.893
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "lcu_per_usd:Canada": {
+      "metric": "MAPE",
+      "chosen": "arima(0, 1, 1)",
+      "error": 2.9321,
+      "naive_error": 3.1255,
+      "improvement_vs_naive_pct": 6.2,
+      "all": {
+        "naive": 3.1255,
+        "drift": 3.507,
+        "mean": 7.1015,
+        "holt": 3.1644,
+        "arima": 2.9321
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "lcu_per_usd:UK": {
+      "metric": "MAPE",
+      "chosen": "naive",
+      "error": 4.1324,
+      "naive_error": 4.1324,
+      "improvement_vs_naive_pct": 0.0,
+      "all": {
+        "naive": 4.1324,
+        "drift": 4.7276,
+        "mean": 15.6272,
+        "holt": 4.3343,
+        "arima": 5.7044
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "lcu_per_usd:Germany": {
+      "metric": "MAPE",
+      "chosen": "holt",
+      "error": 3.5901,
+      "naive_error": 3.9542,
+      "improvement_vs_naive_pct": 9.2,
+      "all": {
+        "naive": 3.9542,
+        "drift": 3.6144,
+        "mean": 5.7058,
+        "holt": 3.5901,
+        "arima": 5.2705
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "lcu_per_usd:Australia": {
+      "metric": "MAPE",
+      "chosen": "naive",
+      "error": 4.1784,
+      "naive_error": 4.1784,
+      "improvement_vs_naive_pct": 0.0,
+      "all": {
+        "naive": 4.1784,
+        "drift": 4.7391,
+        "mean": 8.4323,
+        "holt": 4.3445,
+        "arima": 4.5921
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    },
+    "lcu_per_usd:India": {
+      "metric": "MAPE",
+      "chosen": "drift",
+      "error": 2.5656,
+      "naive_error": 3.5486,
+      "improvement_vs_naive_pct": 27.7,
+      "all": {
+        "naive": 3.5486,
+        "drift": 2.5656,
+        "mean": 30.7178,
+        "holt": 2.6063,
+        "arima": 2.5656
+      },
+      "last_actual_year": 2025,
+      "n_years": 26
+    }
+  }
+}

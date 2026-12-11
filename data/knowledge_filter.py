@@ -90,9 +90,25 @@ class KnowledgeFilter:
             elif cost > budget:
                 soft.append(f"about ${cost - budget:,.0f}/year over budget")
         eng = profile.get("english_test") or {}
-        if "english_min" in row and pd.notna(row.get("english_min")) and eng.get("score"):
-            if float(eng["score"]) < float(row["english_min"]):
-                hard.append(("english", f"English minimum {row['english_min']} vs your {eng['score']}"))
+        # the app's profile stores the test as "type"; older callers used "test"
+        test_name = str(eng.get("type") or eng.get("test") or "").strip().lower()
+        score = eng.get("score")
+
+        requirement_column = {
+            "toefl": "toefl_min",
+            "ielts": "ielts_min",
+        }.get(test_name)
+
+        if requirement_column and score is not None:
+            minimum = row.get(requirement_column)
+
+            if pd.notna(minimum) and float(score) < float(minimum):
+                hard.append(
+                    (
+                        "english",
+                        f"{test_name.upper()} minimum {minimum} vs your {score}",
+                    )
+                )
         return hard, soft
 
     def apply(self, profile: dict, projected_costs: dict[str, float] | None = None) -> FilterResult:

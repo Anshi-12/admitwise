@@ -41,6 +41,8 @@ LIVING = {
 P = [
     dict(program_id="US-STAN-MSCS", university="Stanford University", program="MS in Computer Science",
          country="USA", field="Computer Science", city="Stanford, CA", tuition=23239 * 3, currency="USD",
+         gpa_typical=3.7, toefl_min=90, ielts_min=7,
+         requirements_source="https://gradadmissions.stanford.edu/apply/test-scores",
          note="Graduate School of Engineering, 11-18 units: USD 23,239 per quarter x 3 quarters (2026-27)",
          source="https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates",
          source_type="official",
@@ -188,7 +190,10 @@ def build() -> list[dict]:
         amount, lcur, lnote, lsrc = LIVING[liv] if isinstance(liv, str) else liv
         rows.append({
             "program_id": p["program_id"], "university": p["university"], "program": p["program"],
-            "country": p["country"], "field": p["field"], "ranking": "", "min_gpa": "",
+            "country": p["country"], "field": p["field"], "ranking": p.get("ranking"), "min_gpa": p.get("min_gpa"),
+"gpa_typical": p.get("gpa_typical"),
+"toefl_min": p.get("toefl_min"), "ielts_min": p.get("ielts_min"),
+"requirements_source": p.get("requirements_source"),
             "tuition_usd": round(p["tuition"] * FX[p["currency"]]),
             "living_cost_usd": round(amount * FX[lcur]),
             "description": p["description"], "city": p["city"], "url": p["url"],
