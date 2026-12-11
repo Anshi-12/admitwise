@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "admitwise": {
+      "command": "F:\\SJSU\\Sem1\\recommendor systems\\Project\\admitwise-person3\\.venv\\Scripts\\python.exe",
+      "args": ["F:\\SJSU\\Sem1\\recommendor systems\\Project\\admitwise-person3\\mcp_server\\server.py"]
+    }
+  }
+}

@@ -1,15 +1,42 @@
 import numpy as np
 import pandas as pd
 from pathlib import Path
-from sentence_transformers import SentenceTransformer
+
+
+class _TfidfEncoder:
+    """Fallback when sentence-transformers / PyTorch can't load (e.g. a missing DLL on Windows).
+    Same encode() interface: L2-normalised TF-IDF vectors, so the dot product is cosine similarity."""
+
+    def __init__(self):
+        from sklearn.feature_extraction.text import TfidfVectorizer
+        self.vec = TfidfVectorizer(stop_words="english", ngram_range=(1, 2), sublinear_tf=True)
+        self.fitted = False
+
+    def encode(self, texts, normalize_embeddings=True, show_progress_bar=False):
+        single = isinstance(texts, str)
+        batch = [texts] if single else list(texts)
+        if not self.fitted:
+            m = self.vec.fit_transform(batch)
+            self.fitted = True
+        else:
+            m = self.vec.transform(batch)
+        arr = m.toarray()
+        return arr[0] if single else arr
+
+
+def _load_encoder():
+    try:
+        from sentence_transformers import SentenceTransformer
+        return SentenceTransformer("all-MiniLM-L6-v2"), "sentence-transformers all-MiniLM-L6-v2"
+    except Exception as e:  # ImportError, or OSError when torch's DLLs fail to load
+        print(f"[content] sentence-transformers unavailable ({e.__class__.__name__}); using TF-IDF")
+        return _TfidfEncoder(), "TF-IDF (fallback)"
 
 
 class ContentBasedFiltering:
 
     def __init__(self):
-        self.model = SentenceTransformer(
-            "all-MiniLM-L6-v2"
-        )
+        self.model, self.backend = _load_encoder()
 
     def fit(self, programs):
         self.programs = programs.reset_index(drop=True).copy()

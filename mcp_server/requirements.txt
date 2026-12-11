@@ -1,0 +1,3 @@
+# AdmitWise MCP server. pip install -r mcp_server/requirements.txt
+# (plus the app, recommender and rag requirements it reuses)
+mcp>=2,<3

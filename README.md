@@ -7,7 +7,7 @@ AI-powered university recommender for international students: hybrid recommendat
 | --- | --- | --- |
 | `data/`, `forecasting/` | Person 1 | Program table, knowledge-based filter, forecasts |
 | `recommender/` | Shanila | CF, content-based, hybrid ranker, evaluation |
-| `rag/`, `app/` | Anshita | RAG assistant, Streamlit app |
+| `rag/`, `app/`, `mcp_server/` | Anshita | RAG assistant, Streamlit app, MCP server |
 
 ## Workflow
 Work on your own branch, then open a pull request into `main`. Never push directly to `main`.
@@ -23,6 +23,9 @@ python -m forecasting.run        # World Bank data -> inflation, exchange-rate a
 python -m rag.ingest             # official visa pages -> chunks
 python -m rag.index              # BM25 + embedding index
 streamlit run app/main.py
+
+pip install -r mcp_server/requirements.txt
+python -m mcp_server.demo_client # AdmitWise as MCP tools (see mcp_server/README.md)
 ```
 
-Tests (offline): `python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests`
+Tests (offline): `python -m pytest data/tests forecasting/tests rag/tests app/tests recommender/tests mcp_server/tests`
